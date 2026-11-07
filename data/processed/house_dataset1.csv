@@ -1,0 +1,2865 @@
+Bedrooms,Bathrooms,Floor_area,City,Location,Price_in_taka
+3.0,4.0,1960.0,dhaka,Gulshan,39000000
+3.0,3.0,1705.0,dhaka,Kalabagan,16900000
+3.0,3.0,1370.0,dhaka,Dhanmondi,12500000
+3.0,3.0,2125.0,dhaka,Bashundhara,20000000
+3.0,3.0,2687.0,dhaka,Banani,47500000
+3.0,3.0,1150.0,dhaka,Badda,8800000
+3.0,3.0,2119.0,dhaka,Bashundhara,19000000
+4.0,4.0,2318.0,dhaka,Bashundhara,23000000
+3.0,3.0,1397.0,dhaka,Demra,8000000
+3.0,3.0,2400.0,dhaka,Aftab Nagar,20000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1900.0,dhaka,Bashundhara,21000000
+3.0,3.0,1500.0,dhaka,Aftab Nagar,11000000
+3.0,3.0,1450.0,dhaka,Uttara,9500000
+2.0,2.0,750.0,dhaka,Uttara,6200000
+3.0,3.0,2343.0,dhaka,Uttara,22000000
+3.0,3.0,1185.0,dhaka,Kalabagan,11000000
+3.0,3.0,1610.0,dhaka,Bashundhara,13100000
+4.0,4.0,2180.0,dhaka,Bashundhara,17500000
+4.0,4.0,3650.0,dhaka,Gulshan,78000000
+3.0,3.0,2700.0,dhaka,Gulshan,55000000
+3.0,2.0,1175.0,dhaka,Adabor,8300000
+2.0,2.0,650.0,dhaka,Mirpur,3100000
+3.0,4.0,1331.0,dhaka,Uttara,16000000
+2.0,2.0,900.0,dhaka,Mohammadpur,4500000
+3.0,3.0,1350.0,dhaka,Kathalbagan,14200000
+3.0,3.0,1200.0,dhaka,Mirpur,7500000
+3.0,3.0,2045.0,dhaka,Uttara,23625000
+3.0,3.0,1500.0,dhaka,Niketan,25000000
+3.0,3.0,1410.0,dhaka,Shantinagar,13800000
+2.0,2.0,650.0,dhaka,Sutrapur,4000000
+3.0,3.0,1100.0,dhaka,Mohammadpur,4700000
+3.0,2.0,1220.0,dhaka,Mirpur,5000000
+3.0,3.0,1240.0,dhaka,Mirpur,7320000
+3.0,3.0,1700.0,dhaka,Dakshin Khan,6500000
+3.0,3.0,1400.0,dhaka,Agargaon,8500000
+3.0,3.0,1050.0,dhaka,Mirpur,4700000
+3.0,3.0,1240.0,dhaka,Mirpur,8700000
+3.0,3.0,1504.0,dhaka,Keraniganj,7100000
+2.0,2.0,750.0,dhaka,Shyampur,4000000
+2.0,2.0,750.0,dhaka,Shyampur,3500000
+3.0,5.0,1585.0,dhaka,Aftab Nagar,14000000
+3.0,3.0,1485.0,dhaka,Mohammadpur,13200000
+3.0,3.0,1545.0,dhaka,Mirpur,14000000
+3.0,3.0,1050.0,dhaka,Mirpur,8200000
+16.0,10.0,5600.0,dhaka,Mirpur,32500000
+2.0,2.0,900.0,dhaka,Rampura,4100000
+3.0,3.0,1340.0,dhaka,Dakshin Khan,6200000
+3.0,3.0,1400.0,dhaka,Mohammadpur,11500000
+3.0,3.0,1275.0,dhaka,Badda,8000000
+2.0,2.0,1050.0,dhaka,Ibrahimpur,4800000
+2.0,2.0,850.0,dhaka,Mohakhali,5500000
+3.0,4.0,1440.0,dhaka,Agargaon,7300000
+2.0,3.0,948.0,dhaka,Uttara,7000000
+4.0,4.0,2644.0,dhaka,Gulshan,35000000
+2.0,2.0,800.0,dhaka,Dhanmondi,6950000
+4.0,4.0,2000.0,dhaka,Bashundhara,22000000
+3.0,3.0,1593.0,dhaka,Lalmatia,21500000
+3.0,2.0,1220.0,dhaka,Mirpur,5000000
+2.0,2.0,1040.0,dhaka,Mirpur,6500000
+3.0,3.0,1620.0,dhaka,Khilgaon,16500000
+3.0,3.0,1550.0,dhaka,Bashundhara,14500000
+2.0,2.0,1000.0,dhaka,Mirpur,5500000
+2.0,2.0,740.0,dhaka,Mirpur,4000000
+3.0,3.0,1250.0,dhaka,Mirpur,7800000
+3.0,3.0,1430.0,dhaka,Bashundhara,12000000
+3.0,3.0,1690.0,dhaka,Maghbazar,14800000
+3.0,3.0,1330.0,dhaka,Banasree,7900000
+3.0,3.0,1230.0,dhaka,Mirpur,7400000
+3.0,3.0,1700.0,dhaka,Uttara,17000000
+3.0,3.0,1300.0,dhaka,Uttara,8000000
+3.0,2.0,1175.0,dhaka,Mirpur,6300000
+3.0,3.0,1265.0,dhaka,Mirpur,8500000
+3.0,2.0,1000.0,dhaka,Mirpur,5700000
+3.0,3.0,1554.0,dhaka,Mirpur,11500000
+3.0,3.0,1570.0,dhaka,Savar,5600000
+3.0,2.0,1050.0,dhaka,Mirpur,4500000
+2.0,2.0,815.0,dhaka,Mirpur,4200000
+4.0,5.0,2553.0,dhaka,Uttara,38000000
+3.0,3.0,1590.0,dhaka,Banasree,11200000
+4.0,4.0,2000.0,dhaka,Banasree,21500000
+2.0,2.0,800.0,dhaka,Bashundhara,8600000
+3.0,4.0,1960.0,dhaka,Gulshan,39000000
+3.0,3.0,1705.0,dhaka,Kalabagan,16900000
+3.0,3.0,1370.0,dhaka,Dhanmondi,12500000
+3.0,3.0,2125.0,dhaka,Bashundhara,20000000
+3.0,3.0,2687.0,dhaka,Banani,47500000
+3.0,3.0,1150.0,dhaka,Badda,8800000
+3.0,3.0,2119.0,dhaka,Bashundhara,19000000
+4.0,4.0,2318.0,dhaka,Bashundhara,23000000
+3.0,3.0,1397.0,dhaka,Demra,8000000
+3.0,3.0,2400.0,dhaka,Aftab Nagar,20000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1900.0,dhaka,Bashundhara,21000000
+3.0,3.0,1500.0,dhaka,Aftab Nagar,11000000
+3.0,3.0,1450.0,dhaka,Uttara,9500000
+2.0,2.0,750.0,dhaka,Uttara,6200000
+3.0,3.0,2343.0,dhaka,Uttara,22000000
+3.0,3.0,1350.0,dhaka,Kathalbagan,14200000
+3.0,3.0,1200.0,dhaka,Mirpur,7500000
+3.0,3.0,2045.0,dhaka,Uttara,23625000
+3.0,3.0,1500.0,dhaka,Niketan,25000000
+3.0,3.0,1410.0,dhaka,Shantinagar,13800000
+2.0,2.0,650.0,dhaka,Sutrapur,4000000
+3.0,3.0,1185.0,dhaka,Kalabagan,11000000
+3.0,3.0,1610.0,dhaka,Bashundhara,13100000
+4.0,4.0,2180.0,dhaka,Bashundhara,17500000
+4.0,4.0,3650.0,dhaka,Gulshan,78000000
+3.0,3.0,2700.0,dhaka,Gulshan,55000000
+3.0,2.0,1175.0,dhaka,Adabor,8300000
+2.0,2.0,650.0,dhaka,Mirpur,3100000
+3.0,4.0,1331.0,dhaka,Uttara,16000000
+2.0,2.0,900.0,dhaka,Mohammadpur,4500000
+3.0,2.0,950.0,dhaka,Malibagh,6000000
+2.0,2.0,1230.0,dhaka,Mirpur,5000000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,3.0,1150.0,dhaka,Cantonment,6700000
+3.0,3.0,1250.0,dhaka,Mirpur,7600000
+2.0,2.0,860.0,dhaka,Mirpur,4900000
+3.0,2.0,1050.0,dhaka,Mirpur,6200000
+4.0,4.0,3355.0,dhaka,Uttara,39000000
+3.0,3.0,1375.0,dhaka,Mirpur,12100000
+3.0,2.0,900.0,dhaka,Mirpur,5000000
+3.0,3.0,1008.0,dhaka,Mirpur,4838400
+3.0,2.0,1055.0,dhaka,Dakshin Khan,5300000
+3.0,3.0,1800.0,dhaka,Bashundhara,16000000
+3.0,3.0,1250.0,dhaka,Mirpur,5250000
+8.0,4.0,2146.0,dhaka,Ashulia,10500000
+3.0,2.0,900.0,dhaka,Savar,2900000
+2.0,2.0,1050.0,dhaka,Savar,3360000
+3.0,3.0,1250.0,dhaka,Bashundhara,11500000
+3.0,3.0,1675.0,dhaka,Mirpur,9712500
+3.0,3.0,1300.0,dhaka,Mirpur,7500000
+3.0,4.0,2787.0,dhaka,Dhanmondi,29000000
+4.0,4.0,5040.0,dhaka,Bashundhara,54000000
+3.0,2.0,986.0,dhaka,Uttara,6200000
+2.0,2.0,920.0,dhaka,Dakshin Khan,3300000
+3.0,3.0,1275.0,dhaka,Agargaon,8500000
+3.0,3.0,2290.0,dhaka,Bashundhara,22500000
+3.0,3.0,1400.0,dhaka,Mirpur,7800000
+3.0,2.0,1075.0,dhaka,Mirpur,5500000
+3.0,3.0,1300.0,dhaka,Uttara,9600000
+3.0,3.0,1135.0,dhaka,Dakshin Khan,7500000
+2.0,2.0,855.0,dhaka,Mirpur,4702500
+3.0,3.0,1425.0,dhaka,Rampura,9000000
+3.0,4.0,2380.0,dhaka,Bashundhara,21500000
+4.0,4.0,2000.0,dhaka,Adabor,14800000
+3.0,3.0,1600.0,dhaka,Uttara,14000000
+4.0,4.0,2200.0,dhaka,Mirpur,25000000
+4.0,4.0,3474.0,dhaka,Uttara,45000000
+3.0,4.0,1550.0,dhaka,Aftab Nagar,15000000
+2.0,2.0,850.0,dhaka,Badda,5000000
+3.0,3.0,1380.0,dhaka,Aftab Nagar,9500000
+3.0,3.0,1350.0,dhaka,Banasree,11300000
+3.0,3.0,1470.0,dhaka,Adabor,7000000
+3.0,2.0,1090.0,dhaka,Mirpur,5500000
+3.0,2.0,1220.0,dhaka,Banasree,8000000
+3.0,3.0,1550.0,dhaka,Badda,14500000
+3.0,4.0,1654.0,dhaka,Uttara,12500000
+3.0,2.0,975.0,dhaka,Mirpur,4000000
+2.0,2.0,740.0,dhaka,Mirpur,3500000
+3.0,3.0,1370.0,dhaka,Badda,9200000
+3.0,2.0,950.0,dhaka,Dakshin Khan,4000000
+3.0,3.0,1365.0,dhaka,Badda,8540000
+3.0,3.0,1128.0,dhaka,Badda,7118000
+3.0,4.0,1960.0,dhaka,Gulshan,39000000
+3.0,3.0,1705.0,dhaka,Kalabagan,16900000
+3.0,3.0,1370.0,dhaka,Dhanmondi,12500000
+3.0,3.0,2125.0,dhaka,Bashundhara,20000000
+3.0,3.0,2687.0,dhaka,Banani,47500000
+3.0,3.0,1150.0,dhaka,Badda,8800000
+3.0,3.0,2119.0,dhaka,Bashundhara,19000000
+4.0,4.0,2318.0,dhaka,Bashundhara,23000000
+3.0,3.0,1397.0,dhaka,Demra,8000000
+3.0,3.0,2400.0,dhaka,Aftab Nagar,20000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1900.0,dhaka,Bashundhara,21000000
+3.0,3.0,1500.0,dhaka,Aftab Nagar,11000000
+3.0,3.0,1450.0,dhaka,Uttara,9500000
+2.0,2.0,750.0,dhaka,Uttara,6200000
+3.0,3.0,2343.0,dhaka,Uttara,22000000
+3.0,3.0,1185.0,dhaka,Kalabagan,11000000
+3.0,3.0,1610.0,dhaka,Bashundhara,13100000
+4.0,4.0,2180.0,dhaka,Bashundhara,17500000
+4.0,4.0,3650.0,dhaka,Gulshan,78000000
+3.0,3.0,2700.0,dhaka,Gulshan,55000000
+3.0,2.0,1175.0,dhaka,Adabor,8300000
+2.0,2.0,650.0,dhaka,Mirpur,3100000
+3.0,4.0,1331.0,dhaka,Uttara,16000000
+2.0,2.0,900.0,dhaka,Mohammadpur,4500000
+3.0,3.0,1350.0,dhaka,Kathalbagan,14200000
+3.0,3.0,1200.0,dhaka,Mirpur,7500000
+3.0,3.0,2045.0,dhaka,Uttara,23625000
+3.0,3.0,1500.0,dhaka,Niketan,25000000
+3.0,3.0,1410.0,dhaka,Shantinagar,13800000
+2.0,2.0,650.0,dhaka,Sutrapur,4000000
+3.0,3.0,1100.0,dhaka,Mohammadpur,4700000
+3.0,2.0,1220.0,dhaka,Mirpur,5000000
+3.0,3.0,1240.0,dhaka,Mirpur,7320000
+3.0,3.0,1700.0,dhaka,Dakshin Khan,6500000
+3.0,3.0,1400.0,dhaka,Agargaon,8500000
+3.0,3.0,1050.0,dhaka,Mirpur,4700000
+3.0,3.0,1240.0,dhaka,Mirpur,8700000
+3.0,3.0,1504.0,dhaka,Keraniganj,7100000
+2.0,2.0,750.0,dhaka,Shyampur,4000000
+2.0,2.0,750.0,dhaka,Shyampur,3500000
+3.0,5.0,1585.0,dhaka,Aftab Nagar,14000000
+3.0,3.0,1485.0,dhaka,Mohammadpur,13200000
+3.0,3.0,1545.0,dhaka,Mirpur,14000000
+3.0,3.0,1050.0,dhaka,Mirpur,8200000
+16.0,10.0,5600.0,dhaka,Mirpur,32500000
+2.0,2.0,900.0,dhaka,Rampura,4100000
+3.0,3.0,1340.0,dhaka,Dakshin Khan,6200000
+3.0,3.0,1400.0,dhaka,Mohammadpur,11500000
+3.0,3.0,1275.0,dhaka,Badda,8000000
+2.0,2.0,1050.0,dhaka,Ibrahimpur,4800000
+2.0,2.0,850.0,dhaka,Mohakhali,5500000
+3.0,4.0,1440.0,dhaka,Agargaon,7300000
+2.0,3.0,948.0,dhaka,Uttara,7000000
+4.0,4.0,2644.0,dhaka,Gulshan,35000000
+2.0,2.0,800.0,dhaka,Dhanmondi,6950000
+4.0,4.0,2000.0,dhaka,Bashundhara,22000000
+3.0,3.0,1593.0,dhaka,Lalmatia,21500000
+3.0,2.0,1220.0,dhaka,Mirpur,5000000
+2.0,2.0,1040.0,dhaka,Mirpur,6500000
+3.0,3.0,1620.0,dhaka,Khilgaon,16500000
+3.0,3.0,1550.0,dhaka,Bashundhara,14500000
+2.0,2.0,1000.0,dhaka,Mirpur,5500000
+2.0,2.0,740.0,dhaka,Mirpur,4000000
+3.0,3.0,1250.0,dhaka,Mirpur,7800000
+3.0,3.0,1430.0,dhaka,Bashundhara,12000000
+3.0,3.0,1690.0,dhaka,Maghbazar,14800000
+3.0,3.0,1330.0,dhaka,Banasree,7900000
+3.0,3.0,1230.0,dhaka,Mirpur,7400000
+3.0,3.0,1700.0,dhaka,Uttara,17000000
+3.0,3.0,1300.0,dhaka,Uttara,8000000
+3.0,2.0,1175.0,dhaka,Mirpur,6300000
+3.0,3.0,1265.0,dhaka,Mirpur,8500000
+3.0,2.0,1000.0,dhaka,Mirpur,5700000
+3.0,3.0,1554.0,dhaka,Mirpur,11500000
+3.0,3.0,1570.0,dhaka,Savar,5600000
+3.0,2.0,1050.0,dhaka,Mirpur,4500000
+2.0,2.0,815.0,dhaka,Mirpur,4200000
+4.0,5.0,2553.0,dhaka,Uttara,38000000
+3.0,3.0,1590.0,dhaka,Banasree,11200000
+4.0,4.0,2000.0,dhaka,Banasree,21500000
+2.0,2.0,800.0,dhaka,Bashundhara,8600000
+3.0,4.0,1960.0,dhaka,Gulshan,39000000
+3.0,3.0,1705.0,dhaka,Kalabagan,16900000
+3.0,3.0,1370.0,dhaka,Dhanmondi,12500000
+3.0,3.0,2125.0,dhaka,Bashundhara,20000000
+3.0,3.0,2687.0,dhaka,Banani,47500000
+3.0,3.0,1150.0,dhaka,Badda,8800000
+3.0,3.0,2119.0,dhaka,Bashundhara,19000000
+4.0,4.0,2318.0,dhaka,Bashundhara,23000000
+3.0,3.0,1397.0,dhaka,Demra,8000000
+3.0,3.0,2400.0,dhaka,Aftab Nagar,20000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1300.0,dhaka,Shyampur,8000000
+3.0,3.0,1900.0,dhaka,Bashundhara,21000000
+3.0,3.0,1500.0,dhaka,Aftab Nagar,11000000
+3.0,3.0,1450.0,dhaka,Uttara,9500000
+2.0,2.0,750.0,dhaka,Uttara,6200000
+3.0,3.0,2343.0,dhaka,Uttara,22000000
+3.0,3.0,1350.0,dhaka,Kathalbagan,14200000
+3.0,3.0,1200.0,dhaka,Mirpur,7500000
+3.0,3.0,2045.0,dhaka,Uttara,23625000
+3.0,3.0,1500.0,dhaka,Niketan,25000000
+3.0,3.0,1410.0,dhaka,Shantinagar,13800000
+2.0,2.0,650.0,dhaka,Sutrapur,4000000
+3.0,3.0,1185.0,dhaka,Kalabagan,11000000
+3.0,3.0,1610.0,dhaka,Bashundhara,13100000
+4.0,4.0,2180.0,dhaka,Bashundhara,17500000
+4.0,4.0,3650.0,dhaka,Gulshan,78000000
+3.0,3.0,2700.0,dhaka,Gulshan,55000000
+3.0,2.0,1175.0,dhaka,Adabor,8300000
+2.0,2.0,650.0,dhaka,Mirpur,3100000
+3.0,4.0,1331.0,dhaka,Uttara,16000000
+2.0,2.0,900.0,dhaka,Mohammadpur,4500000
+3.0,2.0,950.0,dhaka,Malibagh,6000000
+2.0,2.0,1230.0,dhaka,Mirpur,5000000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,3.0,1150.0,dhaka,Cantonment,6700000
+3.0,3.0,1250.0,dhaka,Mirpur,7600000
+2.0,2.0,860.0,dhaka,Mirpur,4900000
+3.0,2.0,1050.0,dhaka,Mirpur,6200000
+4.0,4.0,3355.0,dhaka,Uttara,39000000
+3.0,3.0,1375.0,dhaka,Mirpur,12100000
+3.0,2.0,900.0,dhaka,Mirpur,5000000
+3.0,3.0,1008.0,dhaka,Mirpur,4838400
+3.0,2.0,1055.0,dhaka,Dakshin Khan,5300000
+3.0,3.0,1800.0,dhaka,Bashundhara,16000000
+3.0,3.0,1250.0,dhaka,Mirpur,5250000
+8.0,4.0,2146.0,dhaka,Ashulia,10500000
+3.0,2.0,900.0,dhaka,Savar,2900000
+2.0,2.0,1050.0,dhaka,Savar,3360000
+3.0,3.0,1250.0,dhaka,Bashundhara,11500000
+3.0,3.0,1675.0,dhaka,Mirpur,9712500
+3.0,3.0,1300.0,dhaka,Mirpur,7500000
+3.0,4.0,2787.0,dhaka,Dhanmondi,29000000
+4.0,4.0,5040.0,dhaka,Bashundhara,54000000
+3.0,2.0,986.0,dhaka,Uttara,6200000
+2.0,2.0,920.0,dhaka,Dakshin Khan,3300000
+3.0,3.0,1275.0,dhaka,Agargaon,8500000
+3.0,3.0,2290.0,dhaka,Bashundhara,22500000
+3.0,3.0,1400.0,dhaka,Mirpur,7800000
+3.0,2.0,1075.0,dhaka,Mirpur,5500000
+3.0,3.0,1300.0,dhaka,Uttara,9600000
+3.0,3.0,1135.0,dhaka,Dakshin Khan,7500000
+2.0,2.0,855.0,dhaka,Mirpur,4702500
+3.0,3.0,1425.0,dhaka,Rampura,9000000
+3.0,4.0,2380.0,dhaka,Bashundhara,21500000
+4.0,4.0,2000.0,dhaka,Adabor,14800000
+3.0,3.0,1600.0,dhaka,Uttara,14000000
+4.0,4.0,2200.0,dhaka,Mirpur,25000000
+4.0,4.0,3474.0,dhaka,Uttara,45000000
+3.0,4.0,1550.0,dhaka,Aftab Nagar,15000000
+2.0,2.0,850.0,dhaka,Badda,5000000
+3.0,3.0,1380.0,dhaka,Aftab Nagar,9500000
+3.0,3.0,1350.0,dhaka,Banasree,11300000
+3.0,3.0,1470.0,dhaka,Adabor,7000000
+3.0,2.0,1090.0,dhaka,Mirpur,5500000
+3.0,2.0,1220.0,dhaka,Banasree,8000000
+3.0,3.0,1550.0,dhaka,Badda,14500000
+3.0,4.0,1654.0,dhaka,Uttara,12500000
+3.0,2.0,975.0,dhaka,Mirpur,4000000
+2.0,2.0,740.0,dhaka,Mirpur,3500000
+3.0,3.0,1370.0,dhaka,Badda,9200000
+3.0,2.0,950.0,dhaka,Dakshin Khan,4000000
+3.0,3.0,1365.0,dhaka,Badda,8540000
+3.0,3.0,1128.0,dhaka,Badda,7118000
+3.0,3.0,1388.0,dhaka,Badda,9600000
+4.0,3.0,1530.0,dhaka,Mirpur,11500000
+3.0,3.0,1200.0,dhaka,Mirpur,8700000
+3.0,3.0,1200.0,dhaka,Mirpur,8700000
+3.0,3.0,1250.0,dhaka,Aftab Nagar,7600000
+5.0,5.0,4350.0,dhaka,Uttara,57000000
+4.0,4.0,2300.0,dhaka,Banasree,22000000
+3.0,3.0,1550.0,dhaka,Mirpur,9500000
+3.0,3.0,1550.0,dhaka,Bashundhara,12500000
+3.0,3.0,1550.0,dhaka,Bashundhara,12500000
+1.0,1.0,350.0,dhaka,Bashundhara,5500000
+3.0,3.0,1600.0,dhaka,Uttara,16000000
+3.0,3.0,1600.0,dhaka,Uttara,16000000
+3.0,3.0,1800.0,dhaka,Uttara,18000000
+3.0,3.0,1439.0,dhaka,Bashundhara,13000000
+3.0,3.0,1505.0,dhaka,Badda,11500000
+3.0,4.0,1605.0,dhaka,Uttara,17000000
+3.0,3.0,1537.0,dhaka,Bashundhara,14500000
+3.0,3.0,1700.0,dhaka,Bashundhara,16150000
+3.0,3.0,1700.0,dhaka,Bashundhara,16150000
+3.0,2.0,1100.0,dhaka,Cantonment,6000000
+3.0,3.0,1450.0,dhaka,Bashundhara,13100000
+3.0,5.0,1815.0,dhaka,Uttara,22780000
+3.0,3.0,1225.0,dhaka,Bashundhara,11000000
+3.0,3.0,1400.0,dhaka,Mirpur,7800000
+3.0,4.0,1450.0,dhaka,Banasree,14285000
+2.0,2.0,860.0,dhaka,Mirpur,5590000
+3.0,2.0,1085.0,dhaka,Dakshin Khan,6000000
+3.0,3.0,1255.0,dhaka,Dhanmondi,13805000
+4.0,4.0,1910.0,dhaka,Banasree,13752000
+2.0,2.0,800.0,dhaka,Mirpur,3700000
+3.0,3.0,1245.0,dhaka,Mirpur,4500000
+3.0,2.0,1250.0,dhaka,Dakshin Khan,4500000
+3.0,2.0,1000.0,dhaka,Mirpur,5100000
+2.0,2.0,650.0,dhaka,Mirpur,2200000
+2.0,2.0,650.0,dhaka,Mirpur,2300000
+3.0,3.0,1250.0,dhaka,Shiddheswari,11500000
+3.0,2.0,1300.0,dhaka,Mirpur,7000000
+3.0,3.0,1500.0,dhaka,Uttara,9000000
+3.0,4.0,1460.0,dhaka,Mirpur,11000000
+3.0,2.0,1100.0,dhaka,Mirpur,3800000
+2.0,2.0,650.0,dhaka,Mirpur,3000000
+3.0,4.0,1578.0,dhaka,Mirpur,12000000
+3.0,4.0,1584.0,dhaka,Mirpur,12000000
+3.0,3.0,1500.0,dhaka,Uttara,8800000
+2.0,2.0,1050.0,dhaka,Mohammadpur,5500000
+3.0,3.0,1703.0,dhaka,Mirpur,8855600
+2.0,2.0,1000.0,dhaka,Mirpur,4000000
+4.0,4.0,2300.0,dhaka,Bashundhara,15000000
+4.0,4.0,2300.0,dhaka,Bashundhara,15000000
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+6.0,6.0,1900.0,dhaka,Badda,10000000
+3.0,3.0,2156.0,dhaka,Bashundhara,17000000
+3.0,3.0,1300.0,dhaka,Agargaon,9750000
+18.0,10.0,8850.0,dhaka,Banasree,55000000
+3.0,3.0,1360.0,dhaka,Bashundhara,10000000
+3.0,3.0,1332.0,dhaka,Mirpur,5594400
+3.0,4.0,2200.0,dhaka,Mirpur,20000000
+2.0,2.0,850.0,dhaka,Mohammadpur,5100000
+3.0,2.0,1295.0,dhaka,Agargaon,6500000
+3.0,2.0,1100.0,dhaka,Mirpur,9500000
+3.0,2.0,1050.0,dhaka,Uttara,5500000
+46.0,10.0,19200.0,dhaka,Mirpur,75000000
+3.0,3.0,1425.0,dhaka,Mirpur,8537500
+3.0,3.0,1425.0,dhaka,Mirpur,8537500
+3.0,3.0,1410.0,dhaka,Cantonment,7000000
+2.0,2.0,860.0,dhaka,Mirpur,4500000
+3.0,3.0,1254.0,dhaka,Cantonment,5500000
+16.0,10.0,5200.0,dhaka,Mirpur,40000000
+3.0,3.0,1195.0,dhaka,Mirpur,8500000
+3.0,4.0,1800.0,dhaka,Mirpur,7500000
+3.0,3.0,1860.0,dhaka,Bashundhara,12000000
+3.0,4.0,1654.0,dhaka,Uttara,8500000
+3.0,2.0,950.0,dhaka,Mirpur,3500000
+4.0,5.0,2950.0,dhaka,Bashundhara,32000000
+5.0,5.0,3700.0,dhaka,Uttara,44000000
+3.0,2.0,1070.0,dhaka,Cantonment,3800000
+3.0,3.0,1400.0,dhaka,Mirpur,7000000
+4.0,4.0,1451.0,dhaka,Mirpur,7500000
+2.0,2.0,650.0,dhaka,Mirpur,2700000
+2.0,2.0,940.0,dhaka,Mohammadpur,4800000
+3.0,3.0,1554.0,dhaka,Uttara,13500000
+3.0,3.0,1300.0,dhaka,Aftab Nagar,8300000
+3.0,3.0,1300.0,dhaka,Aftab Nagar,8300000
+3.0,2.0,1276.0,dhaka,Mirpur,4000000
+4.0,5.0,3195.0,dhaka,Bashundhara,34100000
+3.0,3.0,1400.0,dhaka,Bashundhara,12500000
+3.0,3.0,1320.0,dhaka,Uttara,9130000
+3.0,3.0,1320.0,dhaka,Dakshin Khan,5000000
+3.0,3.0,1517.0,dhaka,Uttara,11500000
+4.0,4.0,2644.0,dhaka,Gulshan,35000000
+2.0,2.0,800.0,dhaka,Dhanmondi,6950000
+4.0,4.0,2000.0,dhaka,Bashundhara,22000000
+3.0,3.0,1593.0,dhaka,Lalmatia,21500000
+3.0,2.0,1220.0,dhaka,Mirpur,5000000
+2.0,2.0,1040.0,dhaka,Mirpur,6500000
+3.0,3.0,1620.0,dhaka,Khilgaon,16500000
+3.0,3.0,1550.0,dhaka,Bashundhara,14500000
+2.0,2.0,1000.0,dhaka,Mirpur,5500000
+2.0,2.0,740.0,dhaka,Mirpur,4000000
+3.0,3.0,1250.0,dhaka,Mirpur,7800000
+3.0,2.0,875.0,dhaka,Khilgaon,5700000
+2.0,1.0,630.0,dhaka,Mirpur,3500000
+2.0,2.0,800.0,dhaka,Mirpur,5300000
+3.0,3.0,1560.0,dhaka,Bashundhara,14000000
+3.0,4.0,1970.0,dhaka,Bashundhara,21000000
+3.0,3.0,1802.0,dhaka,Uttara,16000000
+3.0,3.0,2500.0,dhaka,Banani,65000000
+3.0,2.0,1000.0,dhaka,Hazaribag,7300000
+4.0,4.0,1720.0,dhaka,Hazaribag,14000000
+3.0,3.0,1245.0,dhaka,Rampura,7100000
+3.0,3.0,1200.0,dhaka,Cantonment,5000000
+2.0,2.0,925.0,dhaka,Banasree,6800000
+3.0,3.0,1485.0,dhaka,Mohammadpur,13200000
+3.0,3.0,1485.0,dhaka,Mohammadpur,13200000
+7.0,8.0,6357.0,dhaka,Dhanmondi,29000000
+3.0,3.0,1200.0,dhaka,Mirpur,6000000
+3.0,3.0,1553.0,dhaka,Kathalbagan,16500000
+3.0,2.0,750.0,dhaka,Mirpur,5200000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,3.0,1595.0,dhaka,Adabor,11232000
+2.0,2.0,850.0,dhaka,Mirpur,6000000
+2.0,2.0,850.0,dhaka,Mirpur,4800000
+3.0,3.0,1425.0,dhaka,Mirpur,8500000
+2.0,1.0,700.0,dhaka,Mirpur,3000000
+3.0,3.0,1480.0,dhaka,Mirpur,10000000
+3.0,3.0,990.0,dhaka,Mohammadpur,4800000
+2.0,1.0,600.0,dhaka,Mohammadpur,3000000
+3.0,2.0,1050.0,dhaka,Mirpur,4800000
+3.0,3.0,1350.0,dhaka,Bashundhara,13000000
+2.0,2.0,1015.0,dhaka,Mirpur,6500000
+2.0,2.0,600.0,dhaka,Dakshin Khan,2600000
+3.0,3.0,1430.0,dhaka,Bashundhara,12000000
+3.0,3.0,1690.0,dhaka,Maghbazar,14800000
+3.0,3.0,1330.0,dhaka,Banasree,7900000
+3.0,3.0,1230.0,dhaka,Mirpur,7400000
+3.0,3.0,1700.0,dhaka,Uttara,17000000
+3.0,3.0,1300.0,dhaka,Uttara,8000000
+3.0,2.0,1175.0,dhaka,Mirpur,6300000
+3.0,3.0,1265.0,dhaka,Mirpur,8500000
+3.0,2.0,1000.0,dhaka,Mirpur,5700000
+2.0,2.0,1100.0,dhaka,Shyampur,4500000
+2.0,2.0,1100.0,dhaka,Shyampur,4500000
+3.0,2.0,1045.0,dhaka,Mirpur,11000000
+3.0,2.0,1100.0,dhaka,Mirpur,6400000
+4.0,4.0,2100.0,dhaka,Banasree,14000000
+3.0,3.0,1250.0,dhaka,Hazaribag,10800000
+4.0,3.0,2375.0,dhaka,Uttara,22000000
+3.0,2.0,1100.0,dhaka,Banasree,7900000
+3.0,2.0,820.0,dhaka,Mirpur,6000000
+3.0,3.0,1125.0,dhaka,Hatirpool,9700000
+2.0,3.0,1220.0,dhaka,Kathalbagan,16300000
+4.0,4.0,2200.0,dhaka,Bashundhara,16500000
+2.0,2.0,970.0,dhaka,Mirpur,4800000
+3.0,3.0,1510.0,dhaka,Mirpur,8200000
+3.0,3.0,1235.0,dhaka,Hazaribag,11800000
+3.0,2.0,950.0,dhaka,Malibagh,6000000
+2.0,2.0,1230.0,dhaka,Mirpur,5000000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,2.0,1150.0,dhaka,Mirpur,6500000
+3.0,3.0,1150.0,dhaka,Cantonment,6700000
+3.0,3.0,1250.0,dhaka,Mirpur,7600000
+2.0,2.0,860.0,dhaka,Mirpur,4900000
+3.0,2.0,1050.0,dhaka,Mirpur,6200000
+4.0,4.0,3355.0,dhaka,Uttara,39000000
+3.0,3.0,1425.0,dhaka,Mirpur,8637500
+3.0,3.0,850.0,dhaka,Mirpur,7000000
+3.0,2.0,1100.0,dhaka,Mirpur,5000000
+3.0,3.0,1100.0,dhaka,Mirpur,4200000
+3.0,3.0,1300.0,dhaka,Mirpur,6500000
+3.0,2.0,1050.0,dhaka,Mirpur,5800000
+3.0,2.0,1070.0,dhaka,Mirpur,4600000
+3.0,3.0,1230.0,dhaka,Agargaon,6400000
+3.0,2.0,879.0,dhaka,Mirpur,5274000
+4.0,4.0,1850.0,dhaka,Malibagh,17500000
+3.0,4.0,1856.0,dhaka,Bashundhara,17500000
+4.0,4.0,1650.0,dhaka,Mirpur,9900000
+2.0,2.0,625.0,dhaka,Mirpur,2500000
+3.0,3.0,1250.0,dhaka,Mirpur,5000000
+2.0,2.0,650.0,dhaka,Mirpur,3000000
+3.0,3.0,1350.0,dhaka,Bashundhara,12000000
+3.0,3.0,1325.0,dhaka,Mirpur,6500000
+3.0,3.0,1852.0,dhaka,Bashundhara,21500000
+3.0,3.0,1210.0,dhaka,Maghbazar,6000000
+3.0,4.0,1654.0,dhaka,Uttara,11000000
+3.0,3.0,1275.0,dhaka,Bashundhara,12500000
+4.0,4.0,1955.0,dhaka,Shiddheswari,25237500
+3.0,3.0,1609.0,dhaka,Banasree,12800000
+3.0,3.0,1410.0,dhaka,Bashundhara,13395000
+2.0,2.0,922.0,dhaka,Dakshin Khan,5000000
+4.0,4.0,2450.0,dhaka,Banani,43000000
+4.0,5.0,2258.0,dhaka,Uttara,28000000
+3.0,4.0,1500.0,dhaka,Bashundhara,12200000
+3.0,2.0,1050.0,dhaka,Mirpur,5000000
+3.0,3.0,1872.0,dhaka,Mirpur,13500000
+3.0,2.0,935.0,dhaka,Mirpur,6610000
+2.0,2.0,750.0,dhaka,Ibrahimpur,3500000
+3.0,2.0,963.0,dhaka,Dumni,2503800
+2.0,2.0,951.0,dhaka,Dumni,2472600
+3.0,3.0,1248.0,dhaka,Dumni,3244800
+3.0,2.0,1046.0,dhaka,Dumni,2800000
+3.0,2.0,1000.0,dhaka,Mirpur,3800000
+3.0,2.0,1050.0,dhaka,Mirpur,5500000
+3.0,3.0,1090.0,dhaka,Mirpur,7085000
+4.0,4.0,3218.0,dhaka,Uttara,27500000
+4.0,4.0,1400.0,dhaka,Ibrahimpur,9500000
+3.0,3.0,1400.0,dhaka,Mirpur,7500000
+4.0,4.0,3200.0,dhaka,Gulshan,58000000
+3.0,3.0,1150.0,dhaka,Mirpur,7000000
+3.0,3.0,1390.0,dhaka,Kathalbagan,22500000
+3.0,3.0,1383.0,dhaka,Dhanmondi,10800000
+4.0,3.0,1650.0,dhaka,Mirpur,11000000
+4.0,3.0,1650.0,dhaka,Mirpur,11000000
+4.0,4.0,2785.0,dhaka,Dhanmondi,44000000
+2.0,2.0,1070.0,dhaka,Uttara,9630000
+3.0,3.0,1450.0,dhaka,Tejgaon,11000000
+3.0,4.0,2475.0,dhaka,Bashundhara,23500000
+3.0,2.0,1200.0,dhaka,Mirpur,7500000
+4.0,5.0,2535.0,dhaka,Bashundhara,16000000
+3.0,3.0,1325.0,dhaka,Badda,8000000
+3.0,3.0,1650.0,dhaka,Keraniganj,8250000
+3.0,3.0,1650.0,dhaka,Keraniganj,8250000
+2.0,2.0,1130.0,dhaka,Keraniganj,5800000
+3.0,3.0,1150.0,dhaka,Dhanmondi,9500000
+3.0,3.0,1587.0,dhaka,Motijheel,15900000
+3.0,3.0,1320.0,dhaka,Mirpur,9300000
+3.0,2.0,1100.0,dhaka,Mirpur,6500000
+3.0,3.0,1375.0,dhaka,Mirpur,12100000
+3.0,2.0,900.0,dhaka,Mirpur,5000000
+3.0,3.0,1008.0,dhaka,Mirpur,4838400
+3.0,2.0,1055.0,dhaka,Dakshin Khan,5300000
+3.0,3.0,1800.0,dhaka,Bashundhara,16000000
+3.0,3.0,1250.0,dhaka,Mirpur,5250000
+3.0,3.0,2200.0,dhaka,Mirpur,21000000
+3.0,3.0,1500.0,dhaka,Badda,12000000
+3.0,3.0,1500.0,dhaka,Uttara,16000000
+2.0,2.0,612.0,dhaka,Mirpur,2900000
+2.0,2.0,650.0,dhaka,Mirpur,4000000
+3.0,3.0,1220.0,dhaka,Banasree,9500000
+2.0,2.0,1020.0,dhaka,Hazaribag,5000000
+3.0,3.0,1310.0,dhaka,Bashundhara,9825000
+3.0,3.0,1310.0,dhaka,Bashundhara,12000000
+2.0,2.0,650.0,dhaka,Mirpur,2800000
+2.0,2.0,650.0,dhaka,Mirpur,2800000
+3.0,3.0,1550.0,dhaka,Mirpur,8600000
+2.0,2.0,930.0,dhaka,Mirpur,5200000
+2.0,2.0,930.0,dhaka,Mirpur,5200000
+4.0,4.0,2400.0,dhaka,Uttara,26000000
+3.0,3.0,1260.0,dhaka,Mirpur,5796000
+2.0,2.0,700.0,dhaka,Mohammadpur,3500000
+3.0,2.0,1240.0,dhaka,Dakshin Khan,8060000
+3.0,2.0,1450.0,dhaka,Dakshin Khan,9425000
+3.0,3.0,1254.0,dhaka,,8300000
+3.0,3.0,1425.0,dhaka,Dhanmondi,9975000
+3.0,3.0,1315.0,dhaka,Mirpur,7375000
+3.0,3.0,1330.0,dhaka,Mirpur,6916000
+3.0,3.0,1400.0,dhaka,Mirpur,6000000
+3.0,4.0,1796.0,dhaka,Bashundhara,14000000
+3.0,3.0,1400.0,dhaka,Mirpur,8140000
+3.0,3.0,1236.0,dhaka,Kafrul,7000000
+3.0,3.0,1150.0,dhaka,Mirpur,6000000
+3.0,2.0,1090.0,dhaka,Mirpur,5500000
+3.0,2.0,1108.0,dhaka,Mirpur,5500000
+2.0,2.0,900.0,dhaka,Mirpur,5000000
+3.0,4.0,1695.0,dhaka,Bashundhara,13500000
+4.0,4.0,2600.0,dhaka,Dhanmondi,49500000
+3.0,3.0,1252.0,dhaka,Badda,7000000
+3.0,3.0,1500.0,dhaka,Aftab Nagar,8250000
+3.0,2.0,1100.0,dhaka,Badda,6050000
+3.0,4.0,1611.0,dhaka,Mirpur,15500000
+3.0,2.0,1050.0,dhaka,Mirpur,5500000
+3.0,3.0,1200.0,dhaka,Mohammadpur,6000000
+3.0,3.0,2050.0,dhaka,Badda,19500000
+2.0,2.0,800.0,dhaka,Ibrahimpur,4445000
+3.0,3.0,1495.0,dhaka,Badda,15750000
+3.0,3.0,1475.0,dhaka,Badda,15550000
+3.0,3.0,1500.0,dhaka,Badda,12800000
+3.0,3.0,1450.0,dhaka,Mirpur,8675000
+3.0,3.0,1400.0,dhaka,Mirpur,8400000
+3.0,3.0,1180.0,dhaka,Mirpur,6500000
+2.0,2.0,780.0,dhaka,Savar,2730000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,3.0,1096.0,dhaka,Mirpur,6600000
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,4.0,2415.0,dhaka,Bashundhara,25500000
+2.0,2.0,810.0,dhaka,Mirpur,3402000
+3.0,3.0,1550.0,dhaka,Bashundhara,11500000
+3.0,3.0,1050.0,dhaka,Mirpur,3750000
+4.0,4.0,4200.0,dhaka,Bashundhara,50400000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+2.0,2.0,1000.0,dhaka,Mirpur,4500000
+4.0,3.0,1518.0,dhaka,Mirpur,10000000
+4.0,4.0,1250.0,dhaka,Mirpur,12500000
+4.0,4.0,2230.0,dhaka,Bashundhara,16000000
+3.0,2.0,1200.0,dhaka,Joar Sahara,6500000
+3.0,3.0,1050.0,dhaka,Mirpur,4500000
+2.0,2.0,650.0,dhaka,Mirpur,4225000
+3.0,3.0,1200.0,dhaka,Mirpur,5400000
+3.0,3.0,1200.0,dhaka,Mirpur,5400000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,3.0,1396.0,dhaka,Nadda,11500000
+3.0,3.0,1300.0,dhaka,Mirpur,7800000
+3.0,3.0,1300.0,dhaka,Mirpur,7800000
+3.0,3.0,1100.0,dhaka,Mirpur,6600000
+3.0,3.0,1250.0,dhaka,Mirpur,7000000
+3.0,3.0,1255.0,dhaka,Khilkhet,6902500
+3.0,3.0,1255.0,dhaka,Khilkhet,6902500
+3.0,3.0,1270.0,dhaka,Khilkhet,6985000
+3.0,3.0,1255.0,dhaka,Khilkhet,6902500
+4.0,4.0,2700.0,dhaka,Bashundhara,27000000
+4.0,4.0,2200.0,dhaka,Mirpur,19000000
+3.0,3.0,1150.0,dhaka,Bashundhara,9000000
+3.0,3.0,1156.0,dhaka,Badda,6800000
+3.0,3.0,1270.0,dhaka,Mirpur,6000000
+2.0,2.0,900.0,dhaka,Mirpur,5500000
+2.0,2.0,900.0,dhaka,Mirpur,5500000
+3.0,2.0,900.0,dhaka,Mirpur,6000000
+3.0,3.0,1200.0,dhaka,Mirpur,7200000
+3.0,3.0,1200.0,dhaka,Banasree,8600000
+3.0,3.0,1830.0,dhaka,Uttara,23000000
+3.0,3.0,1300.0,dhaka,Cantonment,7400000
+3.0,3.0,1634.0,dhaka,Mirpur,9800000
+3.0,4.0,1950.0,dhaka,Dakshin Khan,11000000
+3.0,3.0,1294.0,dhaka,Khilgaon,10000000
+3.0,3.0,1400.0,dhaka,Mirpur,8000000
+2.0,2.0,700.0,dhaka,Mirpur,4000000
+3.0,3.0,1250.0,dhaka,Maghbazar,11675000
+3.0,3.0,1250.0,dhaka,Mirpur,7500000
+3.0,3.0,1550.0,dhaka,Badda,10850000
+3.0,3.0,1450.0,dhaka,Badda,10150000
+2.0,2.0,855.0,dhaka,Mirpur,4275000
+3.0,3.0,1513.0,dhaka,Uttara,13500000
+3.0,4.0,2000.0,dhaka,Uttara,20000000
+3.0,3.0,1175.0,dhaka,Shiddheswari,9987500
+3.0,3.0,1100.0,dhaka,Shahjahanpur,9000000
+3.0,4.0,1637.0,dhaka,Mirpur,12000000
+3.0,3.0,1425.0,dhaka,Mirpur,11500000
+3.0,3.0,1500.0,dhaka,Bashundhara,12000000
+4.0,4.0,2225.0,dhaka,Bashundhara,23500000
+3.0,4.0,2255.0,dhaka,Uttara,22000000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+2.0,2.0,1000.0,dhaka,Mirpur,4500000
+3.0,3.0,1090.0,dhaka,Mohammadpur,6540000
+3.0,3.0,1463.0,dhaka,Mirpur,5852000
+3.0,3.0,1650.0,dhaka,Mohammadpur,7500000
+3.0,2.0,1125.0,dhaka,Dakshin Khan,4775000
+3.0,2.0,1125.0,dhaka,Dakshin Khan,4775000
+3.0,2.0,1150.0,dhaka,Dakshin Khan,4870000
+2.0,2.0,600.0,dhaka,Dakshin Khan,2600000
+3.0,3.0,2060.0,dhaka,Bashundhara,18540000
+3.0,3.0,1425.0,dhaka,Bashundhara,19950000
+3.0,3.0,1280.0,dhaka,Khilkhet,7680000
+4.0,4.0,2650.0,dhaka,Bashundhara,21000000
+3.0,3.0,1218.0,dhaka,Malibagh,11000000
+3.0,3.0,1475.0,dhaka,Malibagh,15000000
+3.0,3.0,1500.0,dhaka,Maghbazar,7300000
+3.0,3.0,1275.0,dhaka,Banasree,10600000
+2.0,2.0,800.0,dhaka,Mirpur,4000000
+2.0,2.0,785.0,dhaka,Uttara,8250000
+3.0,3.0,1800.0,dhaka,Bashundhara,16000000
+3.0,3.0,1700.0,dhaka,Mohammadpur,18500000
+3.0,3.0,1125.0,dhaka,Mirpur,9500000
+3.0,2.0,1200.0,dhaka,Mirpur,11500000
+2.0,2.0,1000.0,dhaka,Shantinagar,7500000
+3.0,2.0,1150.0,dhaka,Shantinagar,9000000
+3.0,4.0,2200.0,dhaka,Mirpur,22000000
+2.0,3.0,850.0,dhaka,Maghbazar,6500000
+3.0,3.0,1500.0,dhaka,Rampura,12000000
+7.0,8.0,15120.0,dhaka,Banasree,85000000
+3.0,3.0,1227.0,dhaka,Bashabo,5800000
+3.0,3.0,1625.0,dhaka,Shyamoli,11000000
+2.0,2.0,900.0,dhaka,Mohammadpur,6500000
+3.0,3.0,1465.0,dhaka,Mirpur,8600000
+3.0,3.0,1600.0,dhaka,Uttara,12000000
+3.0,3.0,1180.0,dhaka,Mirpur,6490000
+3.0,3.0,1215.0,dhaka,Turag,7500000
+3.0,3.0,1410.0,dhaka,Bashundhara,13395000
+2.0,2.0,922.0,dhaka,Dakshin Khan,5000000
+3.0,4.0,1350.0,dhaka,Hatirpool,12150000
+3.0,2.0,820.0,dhaka,Mirpur,3700000
+3.0,3.0,1470.0,dhaka,Adabor,7000000
+3.0,2.0,1090.0,dhaka,Mirpur,5500000
+3.0,3.0,1550.0,dhaka,Badda,14500000
+3.0,4.0,1654.0,dhaka,Uttara,12500000
+3.0,2.0,1140.0,dhaka,Mirpur,6100000
+3.0,3.0,1500.0,dhaka,Ibrahimpur,10800000
+4.0,4.0,2350.0,dhaka,Bashundhara,29000000
+3.0,3.0,1950.0,dhaka,Ibrahimpur,10725000
+3.0,3.0,1200.0,dhaka,Mirpur,6600000
+3.0,2.0,1185.0,dhaka,Mirpur,7700000
+3.0,3.0,1250.0,dhaka,Mirpur,7000000
+3.0,2.0,950.0,dhaka,Cantonment,4400000
+3.0,3.0,1400.0,dhaka,Mirpur,8200000
+3.0,4.0,2009.0,dhaka,Uttara,19900000
+3.0,4.0,1575.0,dhaka,Maghbazar,16000000
+3.0,3.0,1400.0,dhaka,Mirpur,8140000
+3.0,2.0,975.0,dhaka,Mirpur,5000000
+3.0,3.0,1350.0,dhaka,Dakshin Khan,6500000
+3.0,2.0,1115.0,dhaka,Ibrahimpur,5800000
+2.0,2.0,1000.0,dhaka,Dakshin Khan,6000000
+3.0,3.0,1250.0,dhaka,Mirpur,6500000
+6.0,4.0,2829.0,dhaka,Tejgaon,42435000
+3.0,3.0,1650.0,dhaka,Badda,16000000
+3.0,4.0,1654.0,dhaka,Uttara,9500000
+4.0,4.0,2200.0,dhaka,Baridhara,22000000
+3.0,3.0,1245.0,dhaka,Tejgaon,9000000
+3.0,2.0,915.0,dhaka,Mirpur,4000000
+1.0,1.0,250.0,dhaka,Bashundhara,3400000
+3.0,2.0,1000.0,dhaka,Mirpur,5500000
+4.0,4.0,2150.0,dhaka,Bashundhara,18875000
+4.0,4.0,2150.0,dhaka,Bashundhara,18575000
+2.0,2.0,1200.0,dhaka,Mirpur,7000000
+3.0,3.0,1206.0,dhaka,Mohammadpur,14000000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,2.0,1050.0,dhaka,Mirpur,4725000
+2.0,2.0,950.0,dhaka,Mirpur,4275000
+4.0,4.0,1600.0,dhaka,Mohammadpur,7500000
+3.0,3.0,1873.0,dhaka,Mirpur,25500000
+3.0,3.0,1515.0,dhaka,Dhanmondi,19900000
+2.0,2.0,650.0,dhaka,Mirpur,3500000
+2.0,2.0,1015.0,dhaka,Mirpur,6000000
+3.0,2.0,1125.0,dhaka,Dakshin Khan,4775000
+4.0,4.0,1900.0,dhaka,Bashundhara,19000000
+3.0,2.0,1095.0,dhaka,Dakshin Khan,7500000
+3.0,2.0,1000.0,dhaka,Dakshin Khan,7000000
+2.0,2.0,800.0,dhaka,Dakshin Khan,4000000
+3.0,3.0,1616.0,dhaka,Cantonment,7272000
+3.0,2.0,1140.0,dhaka,Mirpur,6200000
+3.0,3.0,1465.0,dhaka,Mirpur,8800000
+2.0,2.0,650.0,dhaka,Mirpur,2400000
+3.0,5.0,2100.0,dhaka,Uttara,29000000
+2.0,2.0,750.0,dhaka,Mirpur,4200000
+4.0,3.0,1160.0,dhaka,Dakshin Khan,4408000
+8.0,4.0,2146.0,dhaka,Ashulia,10500000
+3.0,2.0,900.0,dhaka,Savar,2900000
+2.0,2.0,1050.0,dhaka,Savar,3360000
+3.0,3.0,1250.0,dhaka,Bashundhara,11500000
+3.0,3.0,1675.0,dhaka,Mirpur,9712500
+3.0,3.0,1300.0,dhaka,Mirpur,7500000
+3.0,4.0,2787.0,dhaka,Dhanmondi,29000000
+4.0,4.0,5040.0,dhaka,Bashundhara,54000000
+3.0,2.0,986.0,dhaka,Uttara,6200000
+2.0,2.0,920.0,dhaka,Dakshin Khan,3300000
+3.0,3.0,1275.0,dhaka,Agargaon,8500000
+3.0,3.0,1350.0,dhaka,Mohammadpur,8800000
+2.0,2.0,1000.0,dhaka,Mirpur,3500000
+3.0,3.0,1770.0,dhaka,Mirpur,9000000
+3.0,3.0,1180.0,dhaka,Mirpur,5500000
+4.0,4.0,1250.0,dhaka,Mirpur,6800000
+2.0,2.0,850.0,dhaka,Mirpur,5100000
+3.0,3.0,1220.0,dhaka,Mirpur,7000000
+2.0,2.0,850.0,dhaka,Mirpur,5300000
+4.0,4.0,2000.0,dhaka,Uttara,19000000
+2.0,2.0,600.0,dhaka,Mirpur,2300000
+3.0,3.0,1350.0,dhaka,Bashundhara,12000000
+2.0,2.0,680.0,dhaka,Sutrapur,4000000
+3.0,4.0,2004.0,dhaka,Uttara,17500000
+2.0,2.0,1330.0,dhaka,Banani,19000000
+3.0,4.0,1913.0,dhaka,Uttara,19700000
+3.0,3.0,1420.0,dhaka,Mirpur,11500000
+3.0,3.0,1274.0,dhaka,Banasree,10500000
+18.0,10.0,6800.0,dhaka,Dhanmondi,79000000
+3.0,3.0,1890.0,dhaka,Mirpur,20000000
+3.0,4.0,1500.0,dhaka,Uttara,13500000
+3.0,3.0,2142.0,dhaka,Bashundhara,20500000
+3.0,3.0,2200.0,dhaka,Mirpur,21000000
+3.0,3.0,1500.0,dhaka,Badda,12000000
+3.0,3.0,1250.0,dhaka,Mirpur,8000000
+3.0,3.0,1250.0,dhaka,Mirpur,8000000
+3.0,3.0,1150.0,dhaka,Mirpur,8200000
+3.0,4.0,1680.0,dhaka,Badda,11000000
+3.0,3.0,1400.0,dhaka,Mirpur,8400000
+3.0,3.0,1204.0,dhaka,Mirpur,7500000
+3.0,3.0,1350.0,dhaka,Mirpur,9500000
+4.0,4.0,2400.0,dhaka,Banasree,20800000
+2.0,2.0,1050.0,dhaka,Mirpur,6300000
+3.0,2.0,1100.0,dhaka,Banasree,8500000
+3.0,3.0,1700.0,dhaka,Mirpur,13600000
+3.0,3.0,1700.0,dhaka,Mirpur,13600000
+4.0,4.0,3660.0,dhaka,Gulshan,109800000
+3.0,3.0,1200.0,dhaka,Mohammadpur,6700000
+3.0,4.0,1370.0,dhaka,Kalabagan,9500000
+3.0,2.0,1150.0,dhaka,Tejgaon,6500000
+2.0,2.0,840.0,dhaka,Kafrul,5000000
+3.0,3.0,1450.0,dhaka,Ibrahimpur,9500000
+3.0,2.0,1050.0,dhaka,Mirpur,5500000
+2.0,2.0,1050.0,dhaka,Agargaon,5000000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,3.0,1618.0,dhaka,Uttara,12500000
+4.0,4.0,2280.0,dhaka,Bashundhara,25000000
+3.0,3.0,1450.0,dhaka,Bashundhara,12000000
+3.0,3.0,1290.0,dhaka,Mirpur,6500000
+3.0,3.0,1300.0,dhaka,Hazaribag,6000000
+2.0,2.0,772.0,dhaka,Mirpur,4300000
+3.0,3.0,1495.0,dhaka,Turag,7000000
+2.0,2.0,650.0,dhaka,Mirpur,3500000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,2.0,1120.0,dhaka,Mirpur,5500000
+2.0,2.0,800.0,dhaka,Mirpur,4000000
+3.0,2.0,1000.0,dhaka,Mirpur,6000000
+3.0,2.0,1030.0,dhaka,Mirpur,6000000
+3.0,3.0,1250.0,dhaka,Mirpur,6700000
+3.0,3.0,1105.0,dhaka,Mirpur,7500000
+3.0,3.0,2374.0,dhaka,Bashundhara,26500000
+2.0,2.0,970.0,dhaka,Mirpur,4000000
+3.0,3.0,1239.0,dhaka,Uttara,11000000
+2.0,2.0,1040.0,dhaka,Mirpur,6200000
+3.0,3.0,1350.0,dhaka,Mirpur,8500000
+3.0,3.0,1660.0,dhaka,Uttara,10500000
+4.0,4.0,1497.0,dhaka,Agargaon,9500000
+3.0,2.0,1000.0,dhaka,Mirpur,6500000
+3.0,1.0,700.0,dhaka,Mirpur,2000000
+2.0,2.0,925.0,dhaka,Uttara,5500000
+3.0,3.0,1250.0,dhaka,Dakshin Khan,7000000
+3.0,3.0,1750.0,dhaka,Badda,11000000
+3.0,3.0,1750.0,dhaka,Bashundhara,16000000
+3.0,3.0,1600.0,dhaka,Bashundhara,14500000
+3.0,3.0,1350.0,dhaka,Uttara,13500000
+2.0,2.0,852.0,dhaka,Mirpur,4800000
+3.0,3.0,1850.0,dhaka,Bashundhara,15725000
+4.0,4.0,1675.0,dhaka,Dakshin Khan,11500000
+3.0,3.0,1250.0,dhaka,Mirpur,7500000
+3.0,3.0,1250.0,dhaka,Badda,7500000
+2.0,2.0,700.0,dhaka,Mohammadpur,3000000
+3.0,3.0,1350.0,dhaka,Mirpur,13500000
+3.0,3.0,1400.0,dhaka,Badda,8500000
+2.0,2.0,970.0,dhaka,Badda,8500000
+4.0,4.0,1760.0,dhaka,Maghbazar,14500000
+3.0,3.0,1360.0,dhaka,Mohammadpur,7500000
+3.0,3.0,1600.0,dhaka,Aftab Nagar,12800000
+3.0,4.0,2060.0,dhaka,Lalmatia,32960000
+3.0,4.0,2060.0,dhaka,Lalmatia,32960000
+4.0,4.0,1960.0,dhaka,Mohammadpur,23520000
+3.0,3.0,1500.0,dhaka,Mirpur,11500000
+4.0,4.0,2110.0,dhaka,Uttara,28485000
+2.0,2.0,750.0,dhaka,Mirpur,2625000
+4.0,4.0,1800.0,dhaka,Mohammadpur,14400000
+3.0,3.0,1120.0,dhaka,Ibrahimpur,5040000
+3.0,3.0,1255.0,dhaka,Dhanmondi,19452500
+3.0,3.0,1250.0,dhaka,Cantonment,5000000
+4.0,4.0,2450.0,dhaka,Uttara,31000000
+3.0,3.0,1300.0,dhaka,Maghbazar,11050000
+3.0,3.0,1200.0,dhaka,Mirpur,8700000
+3.0,3.0,1450.0,dhaka,Banasree,11500000
+3.0,3.0,1450.0,dhaka,Uttara,9500000
+3.0,3.0,1680.0,dhaka,Khilkhet,8400000
+3.0,2.0,1000.0,dhaka,Mirpur,6500000
+3.0,3.0,1100.0,dhaka,Mirpur,6700000
+3.0,3.0,1400.0,dhaka,Mirpur,9200000
+3.0,2.0,950.0,dhaka,Rampura,7000000
+2.0,2.0,950.0,dhaka,Rampura,6700000
+3.0,3.0,1150.0,dhaka,Mirpur,5750000
+3.0,3.0,1350.0,dhaka,Mirpur,10150000
+4.0,4.0,2050.0,dhaka,Bashundhara,21525000
+2.0,2.0,850.0,dhaka,Mirpur,4000000
+3.0,3.0,1120.0,dhaka,Mirpur,5600000
+3.0,3.0,1100.0,dhaka,Mirpur,8000000
+3.0,2.0,1100.0,dhaka,Cantonment,4950000
+3.0,3.0,1450.0,dhaka,Badda,10150000
+4.0,4.0,1940.0,dhaka,Banasree,13968000
+3.0,3.0,1350.0,dhaka,Badda,8000000
+3.0,3.0,1322.0,dhaka,Badda,9000000
+4.0,3.0,1635.0,dhaka,Aftab Nagar,10627500
+3.0,3.0,1850.0,dhaka,Aftab Nagar,14800000
+3.0,3.0,1325.0,dhaka,Aftab Nagar,9275000
+3.0,3.0,1220.0,dhaka,Khilgaon,9500000
+3.0,4.0,2025.0,dhaka,Bashundhara,19000000
+3.0,3.0,1275.0,dhaka,Mirpur,8600000
+4.0,4.0,1570.0,dhaka,Mirpur,12500000
+2.0,2.0,800.0,dhaka,Adabor,5600000
+2.0,2.0,950.0,dhaka,Mirpur,6100000
+2.0,2.0,1000.0,dhaka,Mirpur,6500000
+2.0,2.0,975.0,dhaka,Mirpur,6300000
+2.0,2.0,1000.0,dhaka,Mirpur,6500000
+2.0,2.0,980.0,dhaka,Mirpur,5500000
+2.0,2.0,975.0,dhaka,Mirpur,6337500
+3.0,3.0,1285.0,dhaka,Banasree,11000000
+3.0,4.0,1610.0,dhaka,Lalmatia,23000000
+2.0,2.0,650.0,dhaka,Mirpur,2800000
+3.0,3.0,1550.0,dhaka,Mirpur,8600000
+2.0,2.0,930.0,dhaka,Mirpur,5200000
+2.0,2.0,930.0,dhaka,Mirpur,5200000
+4.0,4.0,2400.0,dhaka,Uttara,26000000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+3.0,3.0,1310.0,dhaka,Mirpur,9200000
+2.0,2.0,850.0,dhaka,Mirpur,2500000
+3.0,2.0,1256.0,dhaka,Aftab Nagar,6500000
+3.0,3.0,1200.0,dhaka,Badda,6050000
+3.0,3.0,1530.0,dhaka,Shegunbagicha,15500000
+2.0,2.0,650.0,dhaka,Mirpur,4600000
+3.0,3.0,2150.0,dhaka,Bashundhara,18500000
+3.0,4.0,1316.0,dhaka,Bashundhara,13500000
+3.0,3.0,1325.0,dhaka,Mirpur,6500000
+3.0,3.0,1852.0,dhaka,Bashundhara,21500000
+3.0,3.0,1210.0,dhaka,Maghbazar,6000000
+3.0,4.0,1654.0,dhaka,Uttara,11000000
+3.0,3.0,1275.0,dhaka,Bashundhara,12500000
+4.0,4.0,1955.0,dhaka,Shiddheswari,25237500
+3.0,3.0,1609.0,dhaka,Banasree,12800000
+3.0,3.0,1500.0,dhaka,Badda,12800000
+3.0,3.0,1207.0,dhaka,Badda,12870000
+3.0,3.0,1400.0,dhaka,Agargaon,6500000
+3.0,3.0,1430.0,dhaka,Mirpur,8580000
+3.0,3.0,1310.0,dhaka,Mirpur,7205000
+2.0,2.0,650.0,dhaka,Mirpur,2200000
+2.0,2.0,850.0,dhaka,Khilgaon,5500000
+4.0,3.0,1600.0,dhaka,Badda,12000000
+3.0,3.0,1375.0,dhaka,Mirpur,12000000
+2.0,2.0,1050.0,dhaka,Mirpur,5500000
+3.0,3.0,1450.0,dhaka,Mirpur,8675000
+3.0,3.0,1400.0,dhaka,Mirpur,8400000
+3.0,3.0,1180.0,dhaka,Mirpur,6500000
+2.0,2.0,780.0,dhaka,Savar,2730000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,3.0,1096.0,dhaka,Mirpur,6600000
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,3.0,1365.0,dhaka,Mirpur,7507500
+3.0,4.0,2415.0,dhaka,Bashundhara,25500000
+2.0,2.0,810.0,dhaka,Mirpur,3402000
+3.0,3.0,1550.0,dhaka,Bashundhara,11500000
+3.0,3.0,1050.0,dhaka,Mirpur,3750000
+4.0,4.0,4200.0,dhaka,Bashundhara,50400000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+2.0,2.0,1000.0,dhaka,Mirpur,4500000
+4.0,3.0,1518.0,dhaka,Mirpur,10000000
+4.0,4.0,1250.0,dhaka,Mirpur,12500000
+4.0,4.0,2230.0,dhaka,Bashundhara,16000000
+3.0,2.0,1200.0,dhaka,Joar Sahara,6500000
+3.0,3.0,1050.0,dhaka,Mirpur,4500000
+2.0,2.0,650.0,dhaka,Mirpur,4225000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+3.0,3.0,1400.0,dhaka,Mirpur,6300000
+2.0,2.0,1000.0,dhaka,Mirpur,4500000
+3.0,3.0,1090.0,dhaka,Mohammadpur,6540000
+3.0,3.0,1463.0,dhaka,Mirpur,5852000
+3.0,3.0,1650.0,dhaka,Mohammadpur,7500000
+3.0,2.0,1125.0,dhaka,Dakshin Khan,4775000
+3.0,2.0,1125.0,dhaka,Dakshin Khan,4775000
+3.0,2.0,1150.0,dhaka,Dakshin Khan,4870000
+2.0,2.0,600.0,dhaka,Dakshin Khan,2600000
+2.0,2.0,650.0,dhaka,Mirpur,2200000
+3.0,3.0,1250.0,dhaka,Mirpur,9000000
+3.0,3.0,1250.0,dhaka,Adabor,15000000
+3.0,3.0,1350.0,dhaka,Rampura,11000000
+3.0,3.0,1350.0,dhaka,Mohammadpur,9000000
+3.0,3.0,1250.0,dhaka,Mirpur,7000000
+4.0,5.0,2500.0,dhaka,Bashundhara,22500000
+4.0,5.0,2380.0,dhaka,Bashundhara,29000000
+3.0,3.0,1100.0,dhaka,Mirpur,6100000
+3.0,3.0,1100.0,dhaka,Mirpur,6100000
+4.0,4.0,2500.0,dhaka,Bashundhara,22500000
+3.0,4.0,1900.0,dhaka,Adabor,12350000
+3.0,3.0,1308.0,dhaka,Mirpur,6600000
+2.0,2.0,780.0,dhaka,Mirpur,4000000
+3.0,4.0,1515.0,dhaka,Banasree,12877500
+3.0,3.0,1370.0,dhaka,Mirpur,8500000
+3.0,3.0,1260.0,dhaka,Bashundhara,10710000
+3.0,3.0,1500.0,dhaka,Bashundhara,12750000
+3.0,3.0,1750.0,dhaka,Uttara,19200000
+3.0,3.0,1750.0,dhaka,Uttara,19200000
+3.0,3.0,1070.0,dhaka,Mohammadpur,7490000
+3.0,2.0,970.0,dhaka,Bashabo,5000000
+3.0,3.0,1475.0,dhaka,Dakshin Khan,8850000
+3.0,2.0,900.0,dhaka,Adabor,4000000
+3.0,3.0,1260.0,dhaka,Mirpur,8000000
+3.0,3.0,1596.0,dhaka,Khilgaon,10374000
+3.0,3.0,1350.0,dhaka,Aftab Nagar,10800000
+3.0,3.0,1657.0,dhaka,Uttara,10500000
+2.0,2.0,980.0,dhaka,Badda,4500000
+3.0,3.0,1370.0,dhaka,Badda,7800000
+3.0,3.0,1420.0,dhaka,Mirpur,10500000
+4.0,4.0,2456.0,dhaka,Bashundhara,22104000
+4.0,4.0,2500.0,dhaka,Bashundhara,22500000
+3.0,3.0,1599.0,dhaka,Malibagh,15990000
+8.0,6.0,2100.0,dhaka,Mirpur,5460000
+3.0,3.0,1348.0,dhaka,Aftab Nagar,11200000
+4.0,4.0,2225.0,dhaka,Bashundhara,23500000
+3.0,4.0,2255.0,dhaka,Uttara,22000000
+3.0,3.0,1200.0,dhaka,Mirpur,5400000
+3.0,3.0,1200.0,dhaka,Mirpur,5400000
+3.0,2.0,1100.0,dhaka,Mirpur,4950000
+3.0,3.0,1445.0,dhaka,Kachukhet,6936000
+3.0,3.0,1200.0,dhaka,Mirpur,5000000
+3.0,2.0,1150.0,dhaka,Agargaon,6325000
+3.0,2.0,1150.0,dhaka,Agargaon,6325000
+3.0,3.0,1050.0,dhaka,Ibrahimpur,3750000
+3.0,2.0,1200.0,dhaka,Joar Sahara,5500000
+4.0,3.0,1650.0,dhaka,Mirpur,10000000
+3.0,3.0,1850.0,dhaka,Mirpur,9800000
+3.0,3.0,1420.0,dhaka,Mirpur,8200000
+2.0,2.0,850.0,dhaka,Mirpur,3300000
+3.0,3.0,1475.0,dhaka,Badda,15550000
+3.0,3.0,1375.0,dhaka,Badda,14550000
+3.0,2.0,1050.0,dhaka,Mirpur,4410000
+2.0,2.0,905.0,dhaka,Mirpur,4072500
+2.0,2.0,850.0,dhaka,Mirpur,3825000
+2.0,2.0,600.0,dhaka,Dakshin Khan,2880000
+3.0,3.0,1422.0,dhaka,Badda,9811800
+3.0,2.0,1200.0,dhaka,Badda,6050000
+3.0,3.0,1470.0,dhaka,Ashulia,7800000
+3.0,3.0,1396.0,dhaka,Badda,9674000
+3.0,3.0,1100.0,dhaka,Mirpur,6200000
+3.0,3.0,1625.0,dhaka,Shyamoli,11000000
+2.0,2.0,900.0,dhaka,Mohammadpur,6500000
+3.0,3.0,1465.0,dhaka,Mirpur,8600000
+3.0,3.0,1600.0,dhaka,Uttara,12000000
+3.0,3.0,1180.0,dhaka,Mirpur,6490000
+3.0,3.0,1215.0,dhaka,Turag,7500000
+2.0,2.0,800.0,dhaka,Mirpur,4000000
+2.0,2.0,785.0,dhaka,Uttara,8250000
+3.0,3.0,1800.0,dhaka,Bashundhara,16000000
+3.0,3.0,1700.0,dhaka,Mohammadpur,18500000
+3.0,3.0,1125.0,dhaka,Mirpur,9500000
+3.0,2.0,1200.0,dhaka,Mirpur,11500000
+2.0,2.0,1000.0,dhaka,Shantinagar,7500000
+3.0,2.0,1150.0,dhaka,Shantinagar,9000000
+2.0,2.0,800.0,dhaka,Mirpur,4000000
+3.0,2.0,1000.0,dhaka,Mirpur,6000000
+3.0,2.0,1030.0,dhaka,Mirpur,6000000
+3.0,3.0,1250.0,dhaka,Mirpur,6700000
+3.0,3.0,1105.0,dhaka,Mirpur,7500000
+3.0,3.0,2374.0,dhaka,Bashundhara,26500000
+2.0,2.0,970.0,dhaka,Mirpur,4000000
+3.0,3.0,1239.0,dhaka,Uttara,11000000
+2.0,2.0,1040.0,dhaka,Mirpur,6200000
+3.0,3.0,1350.0,dhaka,Mirpur,8500000
+3.0,3.0,1660.0,dhaka,Uttara,10500000
+4.0,4.0,1497.0,dhaka,Agargaon,9500000
+3.0,3.0,1360.0,dhaka,Mirpur,13900000
+3.0,3.0,1360.0,dhaka,Mirpur,8000000
+4.0,5.0,2220.0,dhaka,Bashundhara,24000000
+3.0,3.0,1100.0,dhaka,Mirpur,6500000
+2.0,2.0,930.0,dhaka,Mirpur,5500000
+3.0,4.0,2250.0,dhaka,Bashundhara,21500000
+3.0,3.0,1238.0,dhaka,Kalabagan,11000000
+3.0,3.0,1700.0,dhaka,Banasree,15000000
+3.0,3.0,1120.0,dhaka,Mirpur,6000000
+3.0,3.0,1150.0,dhaka,Mirpur,6000000
+3.0,3.0,1200.0,dhaka,Mirpur,6000000
+3.0,4.0,1635.0,dhaka,Mirpur,9000000
+3.0,3.0,1445.0,dhaka,Banasree,13000000
+3.0,3.0,1350.0,dhaka,Dakshin Khan,6500000
+3.0,2.0,1115.0,dhaka,Ibrahimpur,5800000
+2.0,2.0,1000.0,dhaka,Dakshin Khan,6000000
+3.0,3.0,1550.0,dhaka,Bashundhara,12000000
+3.0,2.0,975.0,dhaka,Mohammadpur,4000000
+4.0,4.0,2440.0,dhaka,Bashundhara,25400000
+3.0,3.0,2700.0,dhaka,Banani,67500000
+3.0,3.0,2700.0,dhaka,Banani,67500000
+3.0,3.0,1250.0,dhaka,Mohammadpur,7500000
+3.0,3.0,1600.0,dhaka,Aftab Nagar,14400000
+3.0,3.0,1600.0,dhaka,Mohammadpur,19200000
+3.0,3.0,1550.0,dhaka,Aftab Nagar,11500000
+4.0,4.0,2187.0,dhaka,Mohammadpur,39366000
+3.0,3.0,1500.0,dhaka,Rampura,12000000
+7.0,8.0,15120.0,dhaka,Banasree,85000000
+3.0,3.0,1227.0,dhaka,Bashabo,5800000
+3.0,3.0,1150.0,dhaka,Mirpur,6000000
+2.0,1.0,600.0,dhaka,Mirpur,2000000
+3.0,2.0,1050.0,dhaka,Mirpur,4500000
+3.0,3.0,1300.0,dhaka,Mirpur,6500000
+3.0,3.0,2150.0,dhaka,Dhanmondi,23500000
+3.0,3.0,1335.0,dhaka,Uttar Khan,6007500
+3.0,3.0,1186.0,dhaka,Uttar Khan,5337000
+2.0,2.0,895.0,dhaka,Agargaon,5500000
+2.0,2.0,765.0,dhaka,Agargaon,5207500
+2.0,2.0,750.0,dhaka,Mirpur,4000000
+2.0,2.0,750.0,dhaka,Mirpur,4000000
+3.0,3.0,930.0,dhaka,Mirpur,3900000
+3.0,3.0,1542.0,dhaka,Mirpur,8500000
+2.0,2.0,650.0,dhaka,Mirpur,2400000
+3.0,3.0,1250.0,dhaka,Mirpur,6250000
+3.0,2.0,1250.0,dhaka,Mirpur,6250000
+3.0,3.0,1600.0,dhaka,Ibrahimpur,9500000
+3.0,3.0,1275.0,dhaka,Cantonment,5737500
+2.0,2.0,875.0,dhaka,Mirpur,4000000
+3.0,3.0,1300.0,dhaka,Mirpur,6500000
+3.0,3.0,1300.0,dhaka,Mirpur,6500000
+3.0,3.0,1180.0,dhaka,Bashundhara,7500000
+2.0,2.0,956.0,dhaka,Mohammadpur,5800000
+3.0,2.0,1250.0,dhaka,Mohammadpur,7500000
+3.0,2.0,900.0,dhaka,Mirpur,4320000
+3.0,2.0,925.0,dhaka,Mirpur,4440000
+3.0,2.0,900.0,dhaka,Mirpur,4320000
+4.0,4.0,1800.0,dhaka,Mirpur,9000000
+3.0,2.0,1225.0,dhaka,Mirpur,5512500
+3.0,2.0,1100.0,dhaka,Mirpur,4620000
+3.0,2.0,1100.0,dhaka,Ibrahimpur,5800000
+2.0,2.0,1300.0,dhaka,Agargaon,6500000
+3.0,2.0,800.0,dhaka,Mirpur,5300000
+2.0,2.0,830.0,dhaka,Mohammadpur,4700000
+3.0,3.0,1200.0,dhaka,Mirpur,7500000
+3.0,3.0,1465.0,dhaka,Mirpur,8000000
+3.0,2.0,1050.0,dhaka,Mirpur,6000000
+3.0,3.0,1260.0,dhaka,Uttara,7000000
+3.0,3.0,1275.0,dhaka,Mirpur,7200000
+2.0,2.0,855.0,dhaka,Mirpur,4275000
+3.0,3.0,1513.0,dhaka,Uttara,13500000
+3.0,4.0,2000.0,dhaka,Uttara,20000000
+3.0,3.0,1175.0,dhaka,Shiddheswari,9987500
+3.0,3.0,1100.0,dhaka,Shahjahanpur,9000000
+3.0,4.0,1637.0,dhaka,Mirpur,12000000
+3.0,3.0,1425.0,dhaka,Mirpur,11500000
+3.0,3.0,1500.0,dhaka,Bashundhara,12000000
+2.0,2.0,612.0,dhaka,Mirpur,2900000
+2.0,2.0,650.0,dhaka,Mirpur,4000000
+3.0,3.0,1220.0,dhaka,Banasree,9500000
+2.0,2.0,1020.0,dhaka,Hazaribag,5000000
+3.0,3.0,1310.0,dhaka,Bashundhara,9825000
+3.0,3.0,1310.0,dhaka,Bashundhara,12000000
+2.0,2.0,650.0,dhaka,Mirpur,2800000
+4.0,5.0,2900.0,dhaka,Bashundhara,35000000
+2.0,2.0,600.0,dhaka,Mirpur,3250000
+3.0,3.0,1125.0,dhaka,Khilkhet,5925000
+3.0,4.0,2230.0,dhaka,Bashundhara,21200000
+2.0,2.0,1150.0,dhaka,Mirpur,8700000
+3.0,2.0,1175.0,dhaka,Mirpur,7000000
+3.0,3.0,1040.0,dhaka,Banasree,6500000
+3.0,3.0,2060.0,dhaka,Bashundhara,18540000
+3.0,3.0,1425.0,dhaka,Bashundhara,19950000
+3.0,3.0,1280.0,dhaka,Khilkhet,7680000
+4.0,4.0,2650.0,dhaka,Bashundhara,21000000
+3.0,3.0,1218.0,dhaka,Malibagh,11000000
+3.0,3.0,1475.0,dhaka,Malibagh,15000000
+3.0,3.0,1500.0,dhaka,Maghbazar,7300000
+3.0,3.0,1275.0,dhaka,Banasree,10600000
+2.0,2.0,1050.0,dhaka,Ibrahimpur,4800000
+2.0,2.0,850.0,dhaka,Mohakhali,5500000
+3.0,4.0,1440.0,dhaka,Agargaon,7300000
+2.0,3.0,948.0,dhaka,Uttara,7000000
+3.0,3.0,1920.0,dhaka,Mohammadpur,10500000
+2.0,2.0,900.0,dhaka,Uttara,4800000
+2.0,2.0,887.0,dhaka,Keraniganj,3000000
+3.0,2.0,1245.0,dhaka,Mirpur,6800000
+3.0,2.0,1180.0,dhaka,Mirpur,6500000
+3.0,3.0,1250.0,dhaka,Mirpur,8200000
+3.0,3.0,1300.0,dhaka,Mirpur,8500000
+3.0,2.0,1000.0,dhaka,Mirpur,6000000
+3.0,3.0,1265.0,dhaka,Mirpur,8800000
+3.0,3.0,1450.0,dhaka,Shyampur,7000000
+3.0,3.0,1650.0,dhaka,Bashundhara,13200000
+3.0,3.0,1180.0,dhaka,Banasree,7000000
+3.0,4.0,1650.0,dhaka,Uttara,14000000
+3.0,3.0,1240.0,dhaka,Mirpur,8700000
+3.0,3.0,1504.0,dhaka,Keraniganj,7100000
+2.0,2.0,750.0,dhaka,Shyampur,4000000
+2.0,2.0,750.0,dhaka,Shyampur,3500000
+3.0,5.0,1585.0,dhaka,Aftab Nagar,14000000
+3.0,3.0,1485.0,dhaka,Mohammadpur,13200000
+3.0,3.0,1545.0,dhaka,Mirpur,14000000
+3.0,3.0,1050.0,dhaka,Mirpur,8200000
+16.0,10.0,5600.0,dhaka,Mirpur,32500000
+4.0,4.0,1650.0,dhaka,Bashabo,9500000
+4.0,4.0,2250.0,dhaka,Bashundhara,21800000
+3.0,3.0,1350.0,dhaka,Dakshin Khan,8000000
+3.0,3.0,1133.0,dhaka,Mirpur,5200000
+3.0,3.0,980.0,dhaka,Mirpur,5500000
+3.0,3.0,1610.0,dhaka,Mirpur,13000000
+3.0,3.0,1200.0,dhaka,Mirpur,10000000
+3.0,3.0,1120.0,dhaka,Ibrahimpur,5040000
+3.0,3.0,1250.0,dhaka,Mirpur,8625000
+3.0,3.0,1250.0,dhaka,Mirpur,8625000
+3.0,2.0,1100.0,dhaka,Mirpur,6500000
+4.0,4.0,2350.0,dhaka,Bashundhara,19500000
+2.0,2.0,650.0,dhaka,Mirpur,3500000
+2.0,2.0,650.0,dhaka,Mirpur,3500000
+3.0,4.0,1517.0,dhaka,Uttara,11500000
+4.0,5.0,2200.0,dhaka,Shyamoli,23000000
+2.0,2.0,700.0,dhaka,Mirpur,3800000
+13.0,10.0,9900.0,dhaka,Mirpur,37000000
+3.0,3.0,1722.0,dhaka,Bashundhara,18200000
+3.0,3.0,1250.0,dhaka,Mirpur,7500000
+3.0,3.0,1150.0,dhaka,Mirpur,7975000
+2.0,2.0,900.0,dhaka,Dakshin Khan,4600000
+3.0,3.0,1050.0,dhaka,Mirpur,6000000
+3.0,3.0,1200.0,dhaka,Mirpur,5000000
+3.0,3.0,1400.0,dhaka,Bashundhara,12500000
+3.0,3.0,1200.0,dhaka,Mirpur,6000000
+4.0,4.0,1740.0,dhaka,Mirpur,11300000
+3.0,3.0,1200.0,dhaka,Mirpur,7700000
+2.0,2.0,1000.0,dhaka,Mirpur,3500000
+3.0,3.0,1770.0,dhaka,Mirpur,9000000
+3.0,3.0,1250.0,dhaka,Cantonment,6000000
+3.0,3.0,1450.0,dhaka,Bashundhara,12000000
+2.0,2.0,880.0,dhaka,Kafrul,4400000
+3.0,3.0,1375.0,dhaka,Uttara,8400000
+3.0,3.0,1115.0,dhaka,Mirpur,6700000
+3.0,2.0,1000.0,dhaka,Adabor,6800000
+3.0,2.0,820.0,dhaka,Mirpur,3700000
+3.0,3.0,1250.0,dhaka,Mirpur,7000000
+3.0,3.0,1400.0,dhaka,Mirpur,7500000
+4.0,4.0,3200.0,dhaka,Gulshan,58000000
+3.0,3.0,1150.0,dhaka,Mirpur,7000000
+3.0,2.0,1140.0,dhaka,Mirpur,6100000
+3.0,3.0,1500.0,dhaka,Ibrahimpur,10800000
+3.0,3.0,1332.0,dhaka,Ibrahimpur,5791500
+3.0,3.0,1332.0,dhaka,Ibrahimpur,7326000
+3.0,2.0,1150.0,dhaka,Ibrahimpur,6500000
+2.0,2.0,980.0,dhaka,Agargaon,5390000
+2.0,2.0,900.0,dhaka,Mohammadpur,4950000
+3.0,3.0,1250.0,dhaka,Kachukhet,6000000
+3.0,4.0,1851.0,dhaka,Bashundhara,13882500
+3.0,4.0,1700.0,dhaka,Bashundhara,15000000
+3.0,3.0,1050.0,dhaka,Kafrul,6300000
+3.0,3.0,1475.0,dhaka,Badda,15550000
+3.0,3.0,2961.0,dhaka,Gulshan,52500000
+2.0,2.0,900.0,dhaka,Dakshin Khan,3150000
+3.0,3.0,1459.0,dhaka,Uttara,13500000
+3.0,3.0,1500.0,dhaka,Bashundhara,12500000
+3.0,3.0,1350.0,dhaka,Bashundhara,11600000
+4.0,4.0,1560.0,dhaka,Malibagh,11200000
+2.0,2.0,850.0,dhaka,Mirpur,5000000
+3.0,3.0,1518.0,dhaka,Uttara,12400000
+2.0,2.0,1100.0,dhaka,Mirpur,5500000
+3.0,3.0,1250.0,dhaka,Mirpur,7200000
+2.0,2.0,850.0,dhaka,Mirpur,4000000
+3.0,3.0,1200.0,dhaka,Mirpur,5800000
+3.0,2.0,950.0,dhaka,Mirpur,5200000
+3.0,3.0,1500.0,dhaka,Bashundhara,11500000
+3.0,2.0,725.0,dhaka,Mohammadpur,4800000
+3.0,3.0,1350.0,dhaka,Mirpur,6575000
+3.0,3.0,1245.0,dhaka,Ibrahimpur,5353500
+3.0,3.0,1350.0,dhaka,Uttara,8500000
+3.0,3.0,1375.0,dhaka,Mirpur,7000000
+2.0,2.0,860.0,dhaka,Mirpur,4500000
+3.0,2.0,1020.0,dhaka,Mirpur,6000000
+3.0,2.0,1050.0,dhaka,Mirpur,4725000
+2.0,2.0,950.0,dhaka,Mirpur,4275000
+4.0,4.0,2450.0,dhaka,Banani,43000000
+4.0,5.0,2258.0,dhaka,Uttara,28000000
+3.0,4.0,1500.0,dhaka,Bashundhara,12200000
+3.0,2.0,1050.0,dhaka,Mirpur,5000000
+3.0,3.0,1872.0,dhaka,Mirpur,13500000
+3.0,2.0,935.0,dhaka,Mirpur,6610000
+2.0,2.0,750.0,dhaka,Ibrahimpur,3500000
+3.0,2.0,963.0,dhaka,Dumni,2503800
+2.0,2.0,951.0,dhaka,Dumni,2472600
+3.0,3.0,1248.0,dhaka,Dumni,3244800
+3.0,3.0,1550.0,dhaka,Bashundhara,12500000
+1.0,1.0,350.0,dhaka,Bashundhara,5500000
+3.0,3.0,1600.0,dhaka,Uttara,16000000
+3.0,3.0,1600.0,dhaka,Uttara,16000000
+3.0,3.0,1800.0,dhaka,Uttara,18000000
+3.0,3.0,1439.0,dhaka,Bashundhara,13000000
+3.0,3.0,1505.0,dhaka,Badda,11500000
+3.0,4.0,1605.0,dhaka,Uttara,17000000
+3.0,3.0,1537.0,dhaka,Bashundhara,14500000
+3.0,3.0,1350.0,dhaka,Aftab Nagar,9500000
+3.0,3.0,1750.0,dhaka,Uttara,12000000
+4.0,3.0,2000.0,dhaka,Bashundhara,20000000
+3.0,2.0,1000.0,dhaka,Mirpur,6000000
+3.0,3.0,1265.0,dhaka,Mirpur,8800000
+3.0,3.0,1450.0,dhaka,Shyampur,7000000
+2.0,2.0,800.0,dhaka,Dakshin Khan,3800000
+3.0,3.0,2200.0,dhaka,Mirpur,18500000
+3.0,3.0,1350.0,dhaka,Mirpur,7400000
+2.0,2.0,840.0,dhaka,Kafrul,5000000
+3.0,3.0,1450.0,dhaka,Ibrahimpur,9500000
+3.0,2.0,1050.0,dhaka,Mirpur,5500000
+2.0,2.0,1050.0,dhaka,Agargaon,5000000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,3.0,1618.0,dhaka,Uttara,12500000
+4.0,4.0,2280.0,dhaka,Bashundhara,25000000
+3.0,3.0,1450.0,dhaka,Bashundhara,12000000
+3.0,3.0,1290.0,dhaka,Mirpur,6500000
+3.0,3.0,1300.0,dhaka,Hazaribag,6000000
+2.0,2.0,772.0,dhaka,Mirpur,4300000
+3.0,3.0,1495.0,dhaka,Turag,7000000
+2.0,2.0,650.0,dhaka,Mirpur,3500000
+2.0,2.0,650.0,dhaka,Mirpur,3200000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,3.0,1200.0,dhaka,Mirpur,5500000
+3.0,3.0,1475.0,dhaka,Dakshin Khan,8850000
+3.0,2.0,900.0,dhaka,Adabor,4000000
+3.0,3.0,1260.0,dhaka,Mirpur,8000000
+3.0,3.0,1596.0,dhaka,Khilgaon,10374000
+3.0,3.0,1350.0,dhaka,Aftab Nagar,10800000
+3.0,3.0,1657.0,dhaka,Uttara,10500000
+2.0,2.0,980.0,dhaka,Badda,4500000
+3.0,3.0,1370.0,dhaka,Badda,7800000
+3.0,3.0,1420.0,dhaka,Mirpur,10500000
+4.0,4.0,2456.0,dhaka,Bashundhara,22104000
+4.0,4.0,2500.0,dhaka,Bashundhara,22500000
+3.0,3.0,1599.0,dhaka,Malibagh,15990000
+3.0,3.0,1450.0,dhaka,Badda,10150000
+4.0,4.0,1940.0,dhaka,Banasree,13968000
+3.0,3.0,1350.0,dhaka,Badda,8000000
+3.0,3.0,1322.0,dhaka,Badda,9000000
+4.0,3.0,1635.0,dhaka,Aftab Nagar,10627500
+3.0,3.0,1850.0,dhaka,Aftab Nagar,14800000
+3.0,3.0,1245.0,dhaka,Mirpur,4500000
+3.0,2.0,1250.0,dhaka,Dakshin Khan,4500000
+3.0,2.0,1000.0,dhaka,Mirpur,5100000
+3.0,3.0,1400.0,dhaka,Mirpur,8400000
+2.0,2.0,1265.0,dhaka,Shiddheswari,7500000
+5.0,4.0,2400.0,dhaka,Mirpur,18000000
+3.0,3.0,1050.0,dhaka,Shiddheswari,10000000
+3.0,3.0,2100.0,dhaka,Bashundhara,15750000
+3.0,3.0,2100.0,dhaka,Bashundhara,15750000
+2.0,2.0,800.0,dhaka,Mohammadpur,3200000
+4.0,4.0,2140.0,dhaka,Badda,16000000
+3.0,2.0,955.0,dhaka,Mirpur,5000000
+3.0,3.0,1285.0,dhaka,Hazaribag,7788000
+3.0,3.0,2350.0,dhaka,Gulshan,50000000
+3.0,3.0,1412.0,dhaka,Mirpur,7000000
+2.0,2.0,1100.0,dhaka,Mirpur,9000000
+3.0,2.0,1125.0,dhaka,Ibrahimpur,6187500
+3.0,3.0,1205.0,dhaka,Agargaon,6600000
+3.0,3.0,1220.0,dhaka,Agargaon,6800000
+3.0,4.0,1800.0,dhaka,Tejgaon,19000000
+3.0,3.0,900.0,dhaka,Kuril,4050000
+3.0,3.0,1350.0,dhaka,Mirpur,7425000
+2.0,2.0,780.0,dhaka,Mirpur,3120000
+3.0,3.0,1250.0,dhaka,Mirpur,9000000
+2.0,2.0,900.0,dhaka,Mohammadpur,4000000
+2.0,2.0,650.0,dhaka,Mirpur,2300000
+3.0,4.0,1560.0,dhaka,Mohammadpur,10000000
+3.0,3.0,1133.0,dhaka,Agargaon,6231500
+3.0,3.0,1100.0,dhaka,Mirpur,5000000
+3.0,3.0,1390.0,dhaka,Mirpur,7665000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+3.0,3.0,1080.0,dhaka,Mirpur,4320000
+3.0,2.0,1050.0,dhaka,Khilgaon,5500000
+3.0,3.0,1300.0,dhaka,Mirpur,5850000
+3.0,3.0,1300.0,dhaka,Mirpur,5460000
+3.0,3.0,1150.0,dhaka,Mirpur,6000000
+2.0,1.0,600.0,dhaka,Mirpur,2000000
+3.0,2.0,1050.0,dhaka,Mirpur,4500000
+3.0,3.0,1300.0,dhaka,Mirpur,6500000
+3.0,3.0,2150.0,dhaka,Dhanmondi,23500000
+3.0,3.0,1335.0,dhaka,Uttar Khan,6007500
+3.0,3.0,1186.0,dhaka,Uttar Khan,5337000
+2.0,2.0,895.0,dhaka,Agargaon,5500000
+2.0,2.0,765.0,dhaka,Agargaon,5207500
+2.0,2.0,750.0,dhaka,Mirpur,4000000
+2.0,2.0,750.0,dhaka,Mirpur,4000000
+3.0,3.0,930.0,dhaka,Mirpur,3900000
+3.0,3.0,1542.0,dhaka,Mirpur,8500000
+2.0,2.0,650.0,dhaka,Mirpur,2400000
+3.0,3.0,1250.0,dhaka,Mirpur,6250000
+3.0,2.0,1250.0,dhaka,Mirpur,6250000
+3.0,3.0,1600.0,dhaka,Ibrahimpur,9500000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+2.0,2.0,632.0,dhaka,Motijheel,4424000
+3.0,4.0,1560.0,dhaka,Mohammadpur,10000000
+3.0,3.0,1133.0,dhaka,Agargaon,6231500
+3.0,3.0,1100.0,dhaka,Mirpur,5000000
+3.0,3.0,1390.0,dhaka,Mirpur,7665000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+3.0,3.0,1485.0,dhaka,Mirpur,8167000
+3.0,3.0,1080.0,dhaka,Mirpur,4320000
+3.0,2.0,1050.0,dhaka,Khilgaon,5500000
+3.0,3.0,1300.0,dhaka,Mirpur,5850000
+3.0,3.0,1300.0,dhaka,Mirpur,5460000
+3.0,3.0,1410.0,dhaka,Cantonment,7000000
+2.0,2.0,860.0,dhaka,Mirpur,4500000
+3.0,3.0,1254.0,dhaka,Cantonment,5500000
+16.0,10.0,5200.0,dhaka,Mirpur,40000000
+3.0,3.0,1195.0,dhaka,Mirpur,8500000
+3.0,4.0,1800.0,dhaka,Mirpur,7500000
+3.0,3.0,1860.0,dhaka,Bashundhara,12000000
+3.0,4.0,1654.0,dhaka,Uttara,8500000
+3.0,2.0,950.0,dhaka,Mirpur,3500000
+3.0,3.0,1360.0,dhaka,Uttara,13000000
+3.0,3.0,1360.0,dhaka,Bashundhara,10000000
+3.0,3.0,1332.0,dhaka,Mirpur,5594400
+3.0,4.0,2200.0,dhaka,Mirpur,20000000
+3.0,3.0,1537.0,dhaka,Bashundhara,14500000
+3.0,3.0,1585.0,dhaka,Shegunbagicha,13000000
+3.0,3.0,2000.0,dhaka,Bashundhara,17000000
+4.0,4.0,2036.0,dhaka,Bashundhara,17000000
+3.0,2.0,1095.0,dhaka,Badda,7000000
+3.0,3.0,1240.0,dhaka,Aftab Nagar,9000000
+3.0,3.0,1500.0,dhaka,Bashundhara,12500000
+3.0,2.0,1265.0,dhaka,Paltan,12650000
+3.0,3.0,1120.0,dhaka,Rampura,6160000
+3.0,2.0,960.0,dhaka,Dakshin Khan,3700000
+3.0,3.0,1350.0,dhaka,Mirpur,6500000
+2.0,1.0,550.0,dhaka,Kachukhet,2310000
+3.0,2.0,1075.0,dhaka,Bashabo,4062500
+2.0,1.0,682.0,dhaka,Badda,3600000
+2.0,1.0,682.0,dhaka,Badda,3600000
+3.0,3.0,1250.0,dhaka,Bashundhara,10500000
+3.0,3.0,1150.0,dhaka,Uttara,5500000
+3.0,3.0,1550.0,dhaka,Bashundhara,12000000
+3.0,2.0,975.0,dhaka,Mohammadpur,4000000
+3.0,2.0,900.0,dhaka,Mirpur,4320000
+3.0,2.0,925.0,dhaka,Mirpur,4440000
+3.0,2.0,900.0,dhaka,Mirpur,4320000
+4.0,4.0,1800.0,dhaka,Mirpur,9000000
+3.0,2.0,1225.0,dhaka,Mirpur,5512500
+3.0,2.0,1100.0,dhaka,Mirpur,4620000
+3.0,2.0,1100.0,dhaka,Ibrahimpur,5800000
+2.0,2.0,1300.0,dhaka,Agargaon,6500000
+3.0,2.0,800.0,dhaka,Mirpur,5300000
+3.0,3.0,1100.0,dhaka,Uttara,5500000
+4.0,5.0,2900.0,dhaka,Bashundhara,35000000
+2.0,2.0,600.0,dhaka,Mirpur,3250000
+3.0,3.0,1125.0,dhaka,Khilkhet,5925000
+3.0,4.0,2230.0,dhaka,Bashundhara,21200000
+2.0,2.0,1150.0,dhaka,Mirpur,8700000
+3.0,2.0,1175.0,dhaka,Mirpur,7000000
+3.0,3.0,1040.0,dhaka,Banasree,6500000
+4.0,4.0,2700.0,dhaka,Bashundhara,26500000
+4.0,4.0,2440.0,dhaka,Bashundhara,25400000
+3.0,3.0,2700.0,dhaka,Banani,67500000
+3.0,3.0,2700.0,dhaka,Banani,67500000
+3.0,3.0,1250.0,dhaka,Mohammadpur,7500000
+3.0,3.0,1600.0,dhaka,Aftab Nagar,14400000
+3.0,3.0,1600.0,dhaka,Mohammadpur,19200000
+3.0,3.0,1550.0,dhaka,Aftab Nagar,11500000
+4.0,4.0,2187.0,dhaka,Mohammadpur,39366000
+3.0,3.0,1500.0,dhaka,Uttara,15000000
+3.0,4.0,2100.0,dhaka,Bashundhara,23110000
+3.0,3.0,1725.0,dhaka,Aftab Nagar,14662500
+3.0,3.0,1100.0,dhaka,Badda,6050000
+3.0,3.0,1600.0,dhaka,Aftab Nagar,13600000
+3.0,2.0,945.0,dhaka,Mirpur,6200000
+3.0,3.0,1160.0,dhaka,Mirpur,8000000
+3.0,2.0,1250.0,dhaka,Bashabo,7400000
+3.0,3.0,2120.0,dhaka,Lalmatia,33000000
+3.0,3.0,1431.0,dhaka,Uttara,9000000
+4.0,4.0,3900.0,dhaka,Baridhara,52000000
+3.0,3.0,1650.0,chattogram,Chandgaon Ward,9075000
+4.0,5.0,2079.0,chattogram,Bagmoniram Ward,14500000
+3.0,3.0,1644.0,chattogram,West Sholoshohor Ward,9000000
+3.0,3.0,2200.0,chattogram,North Pahartali Ward,12000000
+3.0,3.0,1620.0,chattogram,Muradpur,13000000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+4.0,4.0,3500.0,chattogram,Khulshi,29000000
+3.0,3.0,1800.0,chattogram,Jamal Khan,12160000
+3.0,3.0,1250.0,chattogram,Double Mooring,5500000
+3.0,3.0,1806.0,chattogram,Muradpur,12481000
+33.0,10.0,14740.0,chattogram,Khulshi,90900000
+3.0,3.0,1400.0,chattogram,Khulshi,8200000
+18.0,10.0,10890.0,chattogram,Panchlaish,105000000
+3.0,3.0,1300.0,chattogram,Bayazid,5600000
+3.0,3.0,1250.0,chattogram,North Pahartali Ward,5600000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,1775.0,chattogram,Khulshi,14200000
+3.0,3.0,1750.0,chattogram,West Sholoshohor Ward,7875000
+3.0,3.0,1440.0,chattogram,Bayazid,6500000
+3.0,2.0,905.0,chattogram,Bakalia,3200000
+3.0,3.0,1280.0,chattogram,West Sholoshohor Ward,6000000
+3.0,3.0,1315.0,chattogram,Bakalia,5260000
+3.0,3.0,1275.0,chattogram,Bakalia,5100000
+3.0,4.0,1641.0,chattogram,Muradpur,11000000
+3.0,3.0,1275.0,chattogram,Bakalia,5100000
+3.0,3.0,1806.0,chattogram,Muradpur,12481000
+4.0,4.0,3500.0,chattogram,Khulshi,29000000
+3.0,3.0,1616.0,chattogram,Muradpur,11500000
+3.0,3.0,1300.0,chattogram,Bakalia,7280000
+3.0,3.0,1235.0,chattogram,West Sholoshohor Ward,6500000
+3.0,3.0,1280.0,chattogram,Bayazid,7400000
+2.0,2.0,900.0,chattogram,Bayazid,3800000
+3.0,3.0,1280.0,chattogram,Bayazid,7400000
+3.0,3.0,1800.0,chattogram,Jamal Khan,12160000
+3.0,3.0,1250.0,chattogram,Double Mooring,5500000
+3.0,3.0,1452.0,chattogram,Bagmoniram Ward,9300000
+3.0,3.0,1426.0,chattogram,Halishahar,7117000
+3.0,3.0,1500.0,chattogram,Double Mooring,8700000
+3.0,3.0,1460.0,chattogram,Chandgaon Ward,8100000
+3.0,3.0,1650.0,chattogram,Chandgaon Ward,9075000
+3.0,3.0,1530.0,chattogram,Muradpur,7650000
+33.0,10.0,14740.0,chattogram,Khulshi,90900000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+4.0,5.0,2622.0,chattogram,Bagmoniram Ward,30153000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+3.0,3.0,2200.0,chattogram,North Pahartali Ward,12000000
+3.0,3.0,1620.0,chattogram,Muradpur,13000000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,2200.0,chattogram,Khulshi,17500000
+2.0,2.0,972.0,chattogram,Khulshi,5000000
+3.0,3.0,1450.0,chattogram,Jamal Khan,11500000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,5940000
+3.0,3.0,1200.0,chattogram,Chandgaon Ward,6500000
+50.0,10.0,24500.0,chattogram,Bayazid,70000000
+3.0,3.0,1365.0,chattogram,Bayazid,6000000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+3.0,3.0,1750.0,chattogram,Bayazid,10000000
+3.0,3.0,1352.0,chattogram,Kotwali,6760000
+3.0,3.0,1370.0,chattogram,Kotwali,6850000
+3.0,3.0,1750.0,chattogram,West Sholoshohor Ward,7875000
+3.0,3.0,1440.0,chattogram,Bayazid,6500000
+3.0,2.0,905.0,chattogram,Bakalia,3200000
+3.0,3.0,1280.0,chattogram,West Sholoshohor Ward,6000000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,3.0,1315.0,chattogram,Bakalia,5260000
+3.0,3.0,1275.0,chattogram,Bakalia,5100000
+3.0,3.0,1331.0,chattogram,Chandgaon Ward,7600000
+3.0,3.0,1230.0,chattogram,Double Mooring,9500000
+3.0,3.0,1230.0,chattogram,Double Mooring,16605000
+3.0,3.0,1270.0,chattogram,Double Mooring,17145000
+3.0,3.0,1150.0,chattogram,Halishahar,5000000
+3.0,4.0,1525.0,chattogram,Muradpur,14000000
+3.0,3.0,2071.0,chattogram,East Nasirabad,14459000
+2.0,2.0,1025.0,chattogram,Jalalabad Housing Society,5000000
+2.0,2.0,1017.0,chattogram,Firingee Bazaar Ward,4500000
+3.0,3.0,1200.0,chattogram,North Pahartali Ward,5800000
+3.0,3.0,1565.0,chattogram,Sholokbahar,7260000
+3.0,3.0,1565.0,chattogram,Sholokbahar,7260000
+3.0,3.0,1549.0,chattogram,Double Mooring,7200000
+3.0,3.0,1600.0,chattogram,Muradpur,8000000
+4.0,4.0,1900.0,chattogram,North Kattali Ward,8930000
+4.0,6.0,3000.0,chattogram,Bakalia,15000000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1665.0,chattogram,Sholokbahar,7000000
+3.0,3.0,1950.0,chattogram,Muradpur,13000000
+3.0,3.0,1340.0,chattogram,Enayet Bazaar Ward,7370000
+2.0,2.0,900.0,chattogram,Double Mooring,5300000
+4.0,4.0,2636.0,chattogram,Muradpur,20560800
+3.0,3.0,1350.0,chattogram,North Pahartali Ward,6300000
+3.0,3.0,1800.0,chattogram,Bayazid,10000000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,2020.0,chattogram,Chawk Bazaar Ward,18000000
+3.0,3.0,1750.0,chattogram,Khulshi,11000000
+3.0,3.0,1400.0,chattogram,Khulshi,8500000
+3.0,3.0,1672.0,chattogram,Panchlaish,14200000
+3.0,3.0,1100.0,chattogram,Firingee Bazaar Ward,4950000
+3.0,3.0,1230.0,chattogram,East Madarbari Ward,6396000
+3.0,3.0,1250.0,chattogram,Double Mooring,7500000
+3.0,3.0,1355.0,chattogram,Chandgaon Ward,4742500
+3.0,3.0,1355.0,chattogram,Chandgaon Ward,4742500
+3.0,3.0,1355.0,chattogram,Chandgaon Ward,4742500
+3.0,3.0,2180.0,chattogram,Chandgaon Ward,9000000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,2200.0,chattogram,Khulshi,17500000
+2.0,2.0,972.0,chattogram,Khulshi,5000000
+3.0,4.0,1860.0,chattogram,Muradpur,13820000
+4.0,4.0,1250.0,chattogram,Khulshi,8600000
+3.0,3.0,1150.0,chattogram,Khulshi,7500000
+3.0,3.0,1400.0,chattogram,Bayazid,8000000
+3.0,3.0,1324.0,chattogram,Bagmoniram Ward,9400000
+3.0,3.0,1300.0,chattogram,Bayazid,7200000
+4.0,4.0,2643.0,chattogram,Khulshi,23000000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+4.0,4.0,1638.0,chattogram,Chattogram,8000000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+2.0,2.0,1100.0,chattogram,Chandgaon Ward,4500000
+4.0,3.0,1500.0,chattogram,South Kattali Ward,6000000
+3.0,3.0,1350.0,chattogram,Halishahar,6800000
+3.0,3.0,1575.0,chattogram,East Madarbari Ward,9000000
+3.0,3.0,1250.0,chattogram,Bayazid,4800000
+3.0,3.0,1400.0,chattogram,North Pahartali Ward,7000000
+4.0,4.0,3000.0,chattogram,Khulshi,28000000
+3.0,3.0,825.0,chattogram,South Kattali Ward,3700000
+2.0,2.0,1007.0,chattogram,Firingee Bazaar Ward,5034000
+3.0,3.0,1270.0,chattogram,East Madarbari Ward,6604000
+3.0,3.0,1400.0,chattogram,East Madarbari Ward,7280000
+3.0,3.0,1050.0,chattogram,Firingee Bazaar Ward,5250000
+3.0,3.0,1580.0,chattogram,Firingee Bazaar Ward,7900000
+3.0,3.0,1428.0,chattogram,Halishahar,4998000
+3.0,3.0,1408.0,chattogram,Halishahar,4928000
+4.0,4.0,1500.0,chattogram,Double Mooring,4950000
+4.0,4.0,1500.0,chattogram,Double Mooring,4950000
+3.0,2.0,1500.0,chattogram,Double Mooring,6000000
+3.0,2.0,1600.0,chattogram,Double Mooring,6400000
+23.0,10.0,9150.0,chattogram,Bayazid,32000000
+3.0,3.0,1160.0,chattogram,Bakalia,5220000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,2.0,1200.0,chattogram,Double Mooring,4800000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+4.0,4.0,1638.0,chattogram,Chattogram,8000000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+2.0,2.0,1100.0,chattogram,Chandgaon Ward,4500000
+3.0,3.0,1222.0,chattogram,Double Mooring,4888000
+3.0,3.0,1226.0,chattogram,Double Mooring,4904000
+3.0,3.0,1428.0,chattogram,Halishahar,4998000
+3.0,3.0,1408.0,chattogram,Halishahar,4928000
+4.0,4.0,1500.0,chattogram,Double Mooring,4950000
+4.0,4.0,1500.0,chattogram,Double Mooring,4950000
+3.0,2.0,1500.0,chattogram,Double Mooring,6000000
+3.0,2.0,1600.0,chattogram,Double Mooring,6400000
+23.0,10.0,9150.0,chattogram,Bayazid,32000000
+3.0,3.0,1160.0,chattogram,Bakalia,5220000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,2.0,1200.0,chattogram,Double Mooring,4800000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,6500000
+3.0,3.0,1400.0,chattogram,Bayazid,8000000
+3.0,3.0,1324.0,chattogram,Bagmoniram Ward,9400000
+3.0,3.0,1300.0,chattogram,Bayazid,7200000
+3.0,3.0,1575.0,chattogram,East Madarbari Ward,9000000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,7500000
+3.0,3.0,1000.0,chattogram,Firingee Bazaar Ward,5000000
+3.0,5.0,1622.0,chattogram,Lal Khan Bazaar,9300000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,1878.0,chattogram,Khulshi,15000000
+3.0,3.0,1635.0,chattogram,Khulshi,12000000
+3.0,3.0,1180.0,chattogram,Firingee Bazaar Ward,6490000
+3.0,3.0,1250.0,chattogram,Bayazid,7000000
+3.0,3.0,1000.0,chattogram,Double Mooring,4000000
+3.0,3.0,1400.0,chattogram,East Madarbari Ward,7800000
+3.0,3.0,1080.0,chattogram,Chandgaon Ward,5700000
+3.0,3.0,1555.0,chattogram,Bayazid,6000000
+3.0,3.0,1644.0,chattogram,West Sholoshohor Ward,9000000
+3.0,3.0,1500.0,chattogram,Khulshi,9000000
+3.0,3.0,1200.0,chattogram,Bayazid,4500000
+3.0,4.0,1650.0,chattogram,Bagmoniram Ward,12000000
+2.0,2.0,900.0,chattogram,Railway Colony,4500000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,3.0,1775.0,chattogram,Kotwali,12137500
+3.0,3.0,1700.0,chattogram,Bagmoniram Ward,10500000
+3.0,3.0,1430.0,chattogram,Bagmoniram Ward,8500000
+3.0,4.0,2200.0,chattogram,Khulshi,13000000
+3.0,4.0,2000.0,chattogram,Khulshi,13000000
+3.0,2.0,1290.0,chattogram,Enayet Bazaar Ward,8000000
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1360.0,chattogram,Double Mooring,7888000
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+2.0,3.0,1150.0,chattogram,Jamal Khan,6000000
+4.0,5.0,6509.0,chattogram,Bagmoniram Ward,65000000
+4.0,5.0,4509.0,chattogram,Bagmoniram Ward,45000000
+3.0,3.0,1397.0,chattogram,North Kattali Ward,5838000
+3.0,4.0,1630.0,chattogram,Bayazid,8500000
+3.0,3.0,1370.0,chattogram,Bayazid,6500000
+3.0,2.0,1278.0,chattogram,Bayazid,6500000
+3.0,3.0,1410.0,chattogram,Khulshi,7755000
+3.0,3.0,1354.0,chattogram,Kotwali,6400000
+2.0,2.0,1013.0,chattogram,Double Mooring,5000000
+3.0,3.0,1450.0,chattogram,Jamal Khan,11500000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,5940000
+3.0,3.0,1200.0,chattogram,Chandgaon Ward,6500000
+50.0,10.0,24500.0,chattogram,Bayazid,70000000
+3.0,3.0,1365.0,chattogram,Bayazid,6000000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+3.0,3.0,1750.0,chattogram,Bayazid,10000000
+3.0,3.0,1352.0,chattogram,Kotwali,6760000
+3.0,3.0,1370.0,chattogram,Kotwali,6850000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1375.0,chattogram,Lal Khan Bazaar,8562500
+3.0,3.0,1375.0,chattogram,Lal Khan Bazaar,8562500
+3.0,4.0,1780.0,chattogram,Dewri,13000000
+3.0,3.0,1400.0,chattogram,North Pahartali Ward,7800000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+3.0,3.0,1644.0,chattogram,Sholokbahar,9864000
+3.0,3.0,1646.0,chattogram,Sholokbahar,10039120
+3.0,3.0,1340.0,chattogram,Bayazid,8000000
+3.0,3.0,2250.0,chattogram,Khulshi,16000000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,3.0,1600.0,chattogram,Halishahar,6500000
+3.0,3.0,1100.0,chattogram,Lal Khan Bazaar,5500000
+3.0,3.0,2250.0,chattogram,East Nasirabad,12000000
+3.0,3.0,1644.0,chattogram,Sholokbahar,9864000
+3.0,3.0,1608.0,chattogram,Firingee Bazaar Ward,8040000
+3.0,3.0,1740.0,chattogram,Khulshi,11500000
+3.0,3.0,1775.0,chattogram,Kotwali,12137500
+3.0,3.0,1700.0,chattogram,Bagmoniram Ward,10500000
+3.0,3.0,1430.0,chattogram,Bagmoniram Ward,8500000
+2.0,2.0,900.0,chattogram,Railway Colony,4500000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,4.0,1646.0,chattogram,Khulshi,11028200
+3.0,3.0,1588.0,chattogram,Double Mooring,9800000
+3.0,3.0,1175.0,chattogram,Khulshi,5875000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+3.0,3.0,1699.0,chattogram,Khulshi,8495000
+3.0,3.0,1739.0,chattogram,Khulshi,8695000
+3.0,3.0,1440.0,chattogram,Bayazid,6000000
+3.0,3.0,1440.0,chattogram,Bayazid,6192000
+3.0,3.0,1440.0,chattogram,Bayazid,6000000
+3.0,3.0,1440.0,chattogram,Bayazid,6192000
+3.0,3.0,1440.0,chattogram,Bayazid,6192000
+3.0,4.0,2200.0,chattogram,Khulshi,13000000
+3.0,4.0,2000.0,chattogram,Khulshi,13000000
+3.0,2.0,1290.0,chattogram,Enayet Bazaar Ward,8000000
+3.0,3.0,1397.0,chattogram,North Kattali Ward,5838000
+3.0,4.0,1630.0,chattogram,Bayazid,8500000
+3.0,3.0,1370.0,chattogram,Bayazid,6500000
+3.0,3.0,1314.0,chattogram,Bayazid,7570000
+3.0,3.0,1650.0,chattogram,Khulshi,9675000
+3.0,3.0,1500.0,chattogram,Panchlaish,11000000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,1206.0,chattogram,Bakalia,5427000
+3.0,4.0,1900.0,chattogram,Muradpur,14100000
+2.0,2.0,1120.0,chattogram,West Sholoshohor Ward,6720000
+3.0,3.0,1700.0,chattogram,Chandgaon Ward,8160000
+3.0,3.0,1075.0,chattogram,Double Mooring,5052500
+2.0,2.0,1050.0,chattogram,Bayazid,4000000
+2.0,2.0,864.0,chattogram,Bakalia,4800000
+3.0,3.0,1440.0,chattogram,Khulshi,8200000
+3.0,3.0,1800.0,chattogram,Panchlaish,15824000
+3.0,4.0,1860.0,chattogram,Muradpur,13820000
+4.0,4.0,1841.0,chattogram,Khulshi,16000000
+3.0,3.0,1300.0,chattogram,Bayazid,6200000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+4.0,3.0,1650.0,chattogram,Khulshi,8200000
+2.0,2.0,980.0,chattogram,Double Mooring,4200000
+3.0,3.0,1305.0,chattogram,Khulshi,11000000
+3.0,3.0,1200.0,chattogram,Halishahar,4500000
+3.0,4.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+3.0,3.0,1300.0,chattogram,Bayazid,7500000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1186.0,chattogram,Bakalia,5337000
+3.0,5.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+3.0,2.0,1150.0,chattogram,Double Mooring,6200000
+3.0,3.0,1186.0,chattogram,Bakalia,5337000
+2.0,2.0,854.0,chattogram,Bakalia,4800000
+3.0,3.0,1450.0,chattogram,Khulshi,8500000
+3.0,3.0,1340.0,chattogram,Khulshi,6800000
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+2.0,2.0,950.0,chattogram,Bayazid,5000000
+3.0,3.0,1700.0,chattogram,Double Mooring,8500000
+3.0,3.0,1265.0,chattogram,Double Mooring,5500000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,4.0,1850.0,chattogram,Muradpur,10000000
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+7.0,8.0,11000.0,chattogram,Khulshi,45000000
+3.0,3.0,1300.0,chattogram,Khulshi,9700000
+3.0,3.0,1320.0,chattogram,West Sholoshohor Ward,7000000
+3.0,3.0,1100.0,chattogram,Bakalia,5500000
+3.0,3.0,1612.0,chattogram,Jamal Khan,12000000
+3.0,3.0,965.0,chattogram,Firingee Bazaar Ward,5200000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,1250.0,chattogram,Halishahar,7500000
+3.0,3.0,1400.0,chattogram,West Sholoshohor Ward,8500000
+3.0,3.0,1200.0,chattogram,Halishahar,4500000
+3.0,4.0,2100.0,chattogram,North Pahartali Ward,16000000
+3.0,3.0,1600.0,chattogram,North Pahartali Ward,7000000
+3.0,3.0,1240.0,chattogram,North Pahartali Ward,5000000
+3.0,3.0,1050.0,chattogram,Jamal Khan,7000000
+3.0,3.0,1270.0,chattogram,East Madarbari Ward,6604000
+3.0,3.0,1350.0,chattogram,Bayazid,6000000
+4.0,4.0,2252.0,chattogram,Alkoron Ward,11260000
+3.0,3.0,1350.0,chattogram,North Kattali Ward,6831000
+4.0,5.0,2500.0,chattogram,Alkoron Ward,17500000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+4.0,5.0,2622.0,chattogram,Bagmoniram Ward,30153000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+3.0,2.0,1300.0,chattogram,Bayazid,5800000
+3.0,3.0,1300.0,chattogram,West Sholoshohor Ward,8200000
+3.0,3.0,1600.0,chattogram,Khulshi,10000000
+3.0,3.0,1240.0,chattogram,Chandgaon Ward,7000000
+21.0,10.0,13300.0,chattogram,North Pahartali Ward,105000000
+4.0,4.0,2600.0,chattogram,Bagmoniram Ward,18500000
+4.0,5.0,2410.0,chattogram,Bagmoniram Ward,15500000
+3.0,2.0,850.0,chattogram,Bayazid,3900000
+3.0,3.0,1455.0,chattogram,Jamal Khan,12500000
+3.0,3.0,1460.0,chattogram,Chandgaon Ward,8100000
+3.0,4.0,1756.0,chattogram,Bayazid,9000000
+3.0,3.0,1580.0,chattogram,Kotwali,7200000
+3.0,3.0,1744.0,chattogram,Sholokbahar,8700000
+2.0,2.0,966.0,chattogram,Double Mooring,3800000
+3.0,3.0,1750.0,chattogram,Double Mooring,9500000
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1415.0,chattogram,Double Mooring,5820000
+2.0,2.0,854.0,chattogram,Bakalia,4500000
+3.0,3.0,1520.0,chattogram,Bagmoniram Ward,16000000
+3.0,3.0,1575.0,chattogram,Chawk Bazaar Ward,14014000
+3.0,4.0,1485.0,chattogram,Enayet Bazaar Ward,12000000
+3.0,3.0,1430.0,chattogram,Bakalia,6600000
+3.0,3.0,1485.0,chattogram,North Kattali Ward,8000000
+3.0,3.0,1664.0,chattogram,Bagmoniram Ward,9200000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,1500.0,chattogram,West Sholoshohor Ward,6000000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5900000
+3.0,3.0,1471.0,chattogram,Bakalia,6100000
+21.0,10.0,24000.0,chattogram,Lal Khan Bazaar,60000000
+3.0,3.0,1692.0,chattogram,Panchlaish,16000000
+3.0,3.0,1400.0,chattogram,Bagmoniram Ward,11200000
+3.0,3.0,1462.0,chattogram,North Kattali Ward,9500000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,5940000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,5940000
+3.0,3.0,1400.0,chattogram,Chattogram,7000000
+3.0,3.0,1650.0,chattogram,Double Mooring,6600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+3.0,3.0,1744.0,chattogram,Chandgaon Ward,12000000
+3.0,4.0,2060.0,chattogram,Khulshi,11500000
+3.0,3.0,1250.0,chattogram,Double Mooring,6950000
+3.0,3.0,1530.0,chattogram,Bagmoniram Ward,12300000
+3.0,3.0,1847.0,chattogram,Muradpur,12000000
+3.0,3.0,1500.0,chattogram,Bayazid,8500000
+3.0,3.0,1300.0,chattogram,Jamal Khan,10000000
+3.0,3.0,1330.0,chattogram,Jamal Khan,10000000
+3.0,3.0,1510.0,chattogram,Double Mooring,5285000
+3.0,3.0,1410.0,chattogram,East Nasirabad,8000000
+3.0,3.0,1460.0,chattogram,Bayazid,7000000
+4.0,4.0,2500.0,chattogram,Bayazid,12200000
+3.0,3.0,2200.0,chattogram,Bagmoniram Ward,19000000
+3.0,3.0,1000.0,chattogram,Bakalia,5000000
+3.0,3.0,1300.0,chattogram,Bakalia,8000000
+3.0,3.0,1500.0,chattogram,West Sholoshohor Ward,6000000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1435.0,chattogram,Bakalia,5740000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5900000
+3.0,3.0,1471.0,chattogram,Bakalia,6100000
+3.0,3.0,1625.0,chattogram,Chandgaon Ward,7512500
+3.0,3.0,1313.0,chattogram,Bayazid,6500000
+21.0,10.0,24000.0,chattogram,Lal Khan Bazaar,60000000
+3.0,3.0,1422.0,chattogram,Bakalia,9811800
+3.0,3.0,1433.0,chattogram,Bakalia,9887700
+3.0,3.0,1440.0,chattogram,Bakalia,9936000
+3.0,4.0,1510.0,chattogram,Bakalia,10419000
+3.0,3.0,1744.0,chattogram,Chandgaon Ward,12000000
+3.0,3.0,1924.0,chattogram,Enayet Bazaar Ward,19500000
+3.0,3.0,1500.0,chattogram,Bayazid,12000000
+3.0,3.0,1644.0,chattogram,Sholokbahar,9864000
+3.0,4.0,1800.0,chattogram,Bagmoniram Ward,13000000
+3.0,3.0,1700.0,chattogram,Chandgaon Ward,8000000
+2.0,2.0,1050.0,chattogram,Chawk Bazaar Ward,6000000
+3.0,4.0,1760.0,chattogram,Muradpur,13120000
+2.0,2.0,900.0,chattogram,Bayazid,5000000
+3.0,3.0,1800.0,chattogram,Panchlaish,15824000
+3.0,3.0,1012.0,chattogram,South Kattali Ward,4400000
+3.0,3.0,1200.0,chattogram,Sholokbahar,6000000
+3.0,3.0,1720.0,chattogram,Sholokbahar,7880000
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+2.0,2.0,978.0,chattogram,North Kattali Ward,5500000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1739.0,chattogram,Khulshi,8695000
+3.0,3.0,1175.0,chattogram,Khulshi,5875000
+3.0,3.0,1175.0,chattogram,Khulshi,5875000
+3.0,3.0,1336.0,chattogram,Khulshi,8000000
+3.0,3.0,2000.0,chattogram,Bagmoniram Ward,16000000
+3.0,3.0,1593.0,chattogram,Khulshi,7646400
+3.0,3.0,1699.0,chattogram,Khulshi,8155200
+3.0,3.0,1420.0,chattogram,Khulshi,7810000
+3.0,3.0,1350.0,chattogram,Kotwali,6700000
+3.0,3.0,1801.0,chattogram,East Nasirabad,14817700
+3.0,3.0,1390.0,chattogram,Panchlaish,11000000
+2.0,2.0,1000.0,chattogram,Bayazid,8000000
+2.0,2.0,1000.0,chattogram,Bayazid,8000000
+3.0,3.0,1250.0,chattogram,Double Mooring,6950000
+3.0,3.0,1225.0,chattogram,Bagmoniram Ward,9500000
+3.0,3.0,1300.0,chattogram,Jamal Khan,10000000
+3.0,3.0,1330.0,chattogram,Jamal Khan,10000000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1426.0,chattogram,Halishahar,7130000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1200.0,chattogram,North Pahartali Ward,5200000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1428.0,chattogram,Halishahar,4998000
+3.0,3.0,1400.0,chattogram,North Pahartali Ward,7800000
+3.0,2.0,1500.0,chattogram,Double Mooring,6000000
+3.0,3.0,1135.0,chattogram,Double Mooring,3800000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1550.0,chattogram,Double Mooring,9335000
+3.0,3.0,1550.0,chattogram,Double Mooring,9335000
+3.0,5.0,2000.0,chattogram,Double Mooring,6000000
+3.0,3.0,1536.0,chattogram,Chandgaon Ward,5683200
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,6500000
+22.0,10.0,8000.0,chattogram,Bayazid,29500000
+2.0,2.0,1120.0,chattogram,West Sholoshohor Ward,6720000
+3.0,3.0,1480.0,chattogram,Double Mooring,6660000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1250.0,chattogram,Double Mooring,5000000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1310.0,chattogram,West Sholoshohor Ward,5500000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+3.0,3.0,1186.0,chattogram,Bakalia,5337000
+4.0,5.0,2410.0,chattogram,Bagmoniram Ward,15500000
+3.0,3.0,1650.0,chattogram,Khulshi,9675000
+3.0,4.0,1572.0,chattogram,Chawk Bazaar Ward,8460000
+3.0,3.0,1835.0,chattogram,North Kattali Ward,9800000
+3.0,3.0,1420.0,chattogram,Muradpur,7100000
+4.0,4.0,2100.0,chattogram,Chawk Bazaar Ward,20000000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+3.0,2.0,1000.0,chattogram,Sholokbahar,5500000
+3.0,3.0,1672.0,chattogram,Panchlaish,13300000
+3.0,3.0,1250.0,chattogram,Khulshi,6500000
+3.0,3.0,2200.0,chattogram,Bagmoniram Ward,19000000
+3.0,3.0,1426.0,chattogram,Halishahar,7500000
+3.0,4.0,1620.0,chattogram,Khulshi,10854000
+3.0,4.0,1646.0,chattogram,Khulshi,11028200
+3.0,4.0,1620.0,chattogram,Khulshi,10854000
+3.0,4.0,1686.0,chattogram,Khulshi,11296200
+3.0,3.0,1175.0,chattogram,Khulshi,5875000
+3.0,3.0,1739.0,chattogram,Khulshi,8695000
+3.0,3.0,1440.0,chattogram,Bayazid,6192000
+3.0,3.0,1200.0,chattogram,North Kattali Ward,5400000
+3.0,3.0,1235.0,chattogram,Firingee Bazaar Ward,6175000
+2.0,2.0,1003.0,chattogram,Firingee Bazaar Ward,5000000
+3.0,3.0,1103.0,chattogram,Firingee Bazaar Ward,5515000
+2.0,2.0,890.0,chattogram,Bayazid,3000000
+3.0,3.0,1320.0,chattogram,Halishahar,5544000
+3.0,3.0,1270.0,chattogram,Halishahar,5334000
+3.0,3.0,1270.0,chattogram,Halishahar,5334000
+3.0,3.0,1607.0,chattogram,Chawk Bazaar Ward,13000000
+3.0,3.0,982.0,chattogram,North Pahartali Ward,3928000
+2.0,2.0,805.0,chattogram,North Pahartali Ward,3220000
+3.0,3.0,1102.0,chattogram,North Pahartali Ward,4408000
+3.0,3.0,1250.0,chattogram,Bayazid,6000000
+3.0,3.0,1120.0,chattogram,North Kattali Ward,5040000
+3.0,2.0,1300.0,chattogram,Bayazid,5800000
+3.0,3.0,1300.0,chattogram,West Sholoshohor Ward,8200000
+4.0,4.0,2961.0,chattogram,Bagmoniram Ward,29500000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+3.0,2.0,1000.0,chattogram,Sholokbahar,5500000
+3.0,3.0,1672.0,chattogram,Panchlaish,13300000
+3.0,3.0,1250.0,chattogram,Khulshi,6500000
+3.0,3.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+3.0,3.0,1650.0,chattogram,Khulshi,9675000
+2.0,3.0,1200.0,chattogram,Chandgaon Ward,7500000
+3.0,3.0,1270.0,chattogram,East Madarbari Ward,6604000
+3.0,3.0,1350.0,chattogram,Bayazid,6000000
+4.0,4.0,2252.0,chattogram,Alkoron Ward,11260000
+3.0,3.0,1350.0,chattogram,North Kattali Ward,6831000
+4.0,5.0,2500.0,chattogram,Alkoron Ward,17500000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+4.0,5.0,2622.0,chattogram,Bagmoniram Ward,30153000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+3.0,4.0,1760.0,chattogram,Chawk Bazaar Ward,16000000
+3.0,3.0,1433.0,chattogram,Bayazid,7800000
+3.0,3.0,1870.0,chattogram,East Nasirabad,13500000
+3.0,3.0,1595.0,chattogram,Chawk Bazaar Ward,11000000
+2.0,2.0,815.0,chattogram,Khulshi,3600000
+3.0,3.0,1050.0,chattogram,Jamal Khan,7000000
+22.0,10.0,8000.0,chattogram,Bayazid,29500000
+2.0,2.0,1120.0,chattogram,West Sholoshohor Ward,6720000
+3.0,3.0,1480.0,chattogram,Double Mooring,6660000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1250.0,chattogram,Double Mooring,5000000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1310.0,chattogram,West Sholoshohor Ward,5500000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+3.0,3.0,1186.0,chattogram,Bakalia,5337000
+3.0,3.0,1450.0,chattogram,North Pahartali Ward,7500000
+20.0,10.0,14400.0,chattogram,North Pahartali Ward,55000000
+7.0,8.0,3888.0,chattogram,Halishahar,12000000
+3.0,3.0,2250.0,chattogram,Lal Khan Bazaar,29000000
+3.0,3.0,1645.0,chattogram,Halishahar,7731500
+3.0,2.0,1224.0,chattogram,Halishahar,5100000
+3.0,3.0,1400.0,chattogram,Lal Khan Bazaar,7500000
+3.0,3.0,1372.0,chattogram,Lal Khan Bazaar,7200000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,1428.0,chattogram,Halishahar,4998000
+2.0,2.0,990.0,chattogram,West Madarbari Ward,3960000
+3.0,3.0,1170.0,chattogram,Bakalia,4600000
+2.0,2.0,950.0,chattogram,Double Mooring,3400000
+4.0,4.0,3699.0,chattogram,Khulshi,33000000
+2.0,2.0,900.0,chattogram,Bayazid,5000000
+3.0,3.0,1800.0,chattogram,Panchlaish,15824000
+3.0,4.0,1760.0,chattogram,Muradpur,13120000
+3.0,3.0,1426.0,chattogram,Halishahar,7130000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1200.0,chattogram,North Pahartali Ward,5200000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1428.0,chattogram,Halishahar,4998000
+3.0,3.0,1400.0,chattogram,North Pahartali Ward,7800000
+3.0,2.0,1500.0,chattogram,Double Mooring,6000000
+3.0,3.0,1135.0,chattogram,Double Mooring,3800000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1550.0,chattogram,Double Mooring,9335000
+3.0,3.0,1550.0,chattogram,Double Mooring,9335000
+3.0,5.0,2000.0,chattogram,Double Mooring,6000000
+3.0,3.0,1536.0,chattogram,Chandgaon Ward,5683200
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,6500000
+3.0,3.0,1012.0,chattogram,South Kattali Ward,4400000
+3.0,3.0,1200.0,chattogram,Sholokbahar,6000000
+3.0,4.0,1994.0,chattogram,Panchlaish,15000000
+3.0,4.0,1610.0,chattogram,Muradpur,10500000
+3.0,3.0,1720.0,chattogram,Sholokbahar,7880000
+3.0,3.0,1524.0,chattogram,Khulshi,9500000
+4.0,4.0,1700.0,chattogram,West Sholoshohor Ward,9500000
+3.0,4.0,2150.0,chattogram,Khulshi,13000000
+3.0,3.0,1450.0,chattogram,Bakalia,6500000
+4.0,4.0,2775.0,chattogram,Muradpur,21645000
+3.0,3.0,1650.0,chattogram,Bayazid,6600000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+2.0,2.0,874.0,chattogram,Bakalia,4800000
+3.0,3.0,1450.0,chattogram,Muradpur,9000000
+3.0,3.0,1520.0,chattogram,East Nasirabad,10000000
+3.0,3.0,1520.0,chattogram,East Nasirabad,10000000
+3.0,3.0,1425.0,chattogram,Enayet Bazaar Ward,8550000
+3.0,4.0,1900.0,chattogram,Muradpur,14250000
+3.0,3.0,1200.0,chattogram,Bayazid,5000000
+2.0,2.0,864.0,chattogram,Bakalia,4800000
+2.0,2.0,874.0,chattogram,Bakalia,4800000
+3.0,3.0,1760.0,chattogram,Chawk Bazaar Ward,14000000
+3.0,3.0,1607.0,chattogram,Chawk Bazaar Ward,13000000
+3.0,3.0,1650.0,chattogram,Chandgaon Ward,9075000
+2.0,2.0,1150.0,chattogram,Sholokbahar,5800000
+3.0,3.0,1360.0,chattogram,Mohammadpur,8000000
+3.0,3.0,1500.0,chattogram,Bagmoniram Ward,10000000
+3.0,3.0,1400.0,chattogram,North Pahartali Ward,9200000
+3.0,3.0,1324.0,chattogram,Chawk Bazaar Ward,11500000
+4.0,5.0,2600.0,chattogram,Khulshi,13500000
+3.0,3.0,1175.0,chattogram,Double Mooring,4700000
+3.0,2.0,1000.0,chattogram,East Sholoshohor Ward,4000000
+3.0,3.0,1400.0,chattogram,Halishahar,8000000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1770.0,chattogram,Chandgaon Ward,7020000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+2.0,2.0,1140.0,chattogram,West Sholoshohor Ward,6840000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+3.0,4.0,2000.0,chattogram,Khulshi,13000000
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+4.0,5.0,2500.0,chattogram,Bagmoniram Ward,25000000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1650.0,chattogram,Khulshi,9675000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,1300.0,chattogram,Halishahar,4940000
+3.0,3.0,1700.0,chattogram,Bayazid,7000000
+3.0,3.0,1302.0,chattogram,Bakalia,5859000
+3.0,3.0,1510.0,chattogram,Double Mooring,7000000
+3.0,3.0,1550.0,chattogram,Double Mooring,9300000
+2.0,2.0,1120.0,chattogram,West Sholoshohor Ward,6720000
+3.0,3.0,1700.0,chattogram,Bayazid,7000000
+3.0,3.0,1565.0,chattogram,Double Mooring,7500000
+3.0,3.0,1275.0,chattogram,Bakalia,4845000
+3.0,3.0,1150.0,chattogram,East Sholoshohor Ward,5200000
+3.0,3.0,1390.0,chattogram,Panchlaish,11000000
+3.0,3.0,1300.0,chattogram,Khulshi,9700000
+7.0,8.0,7560.0,chattogram,Khulshi,60000000
+3.0,3.0,1690.0,chattogram,Double Mooring,8400000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+4.0,3.0,1850.0,chattogram,North Kattali Ward,8500000
+3.0,4.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+3.0,3.0,1300.0,chattogram,Bayazid,5600000
+3.0,3.0,1360.0,chattogram,Double Mooring,7888000
+2.0,2.0,1060.0,chattogram,Khulshi,5500000
+3.0,3.0,2600.0,chattogram,Khulshi,25000000
+3.0,3.0,1450.0,chattogram,Chandgaon Ward,7500000
+3.0,3.0,1305.0,chattogram,Khulshi,11000000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,1400.0,chattogram,Halishahar,8000000
+2.0,2.0,2160.0,chattogram,Double Mooring,12500000
+3.0,3.0,1100.0,chattogram,Bakalia,5500000
+3.0,3.0,1800.0,chattogram,Bayazid,8200000
+3.0,3.0,1590.0,chattogram,North Kattali Ward,7473000
+3.0,3.0,1375.0,chattogram,Double Mooring,4812500
+3.0,3.0,1480.0,chattogram,Jamal Khan,11000000
+3.0,3.0,1255.0,chattogram,Chawk Bazaar Ward,10000000
+2.0,2.0,800.0,chattogram,Double Mooring,3700000
+3.0,3.0,1690.0,chattogram,Double Mooring,9119000
+3.0,3.0,1956.0,chattogram,North Kattali Ward,10000000
+3.0,3.0,1544.0,chattogram,Khulshi,7148000
+4.0,5.0,2500.0,chattogram,Bagmoniram Ward,17500000
+3.0,3.0,1365.0,chattogram,Bayazid,11000000
+3.0,3.0,1550.0,chattogram,Double Mooring,9300000
+3.0,3.0,1550.0,chattogram,Double Mooring,9335000
+3.0,3.0,1550.0,chattogram,Double Mooring,8835000
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1500.0,chattogram,North Kattali Ward,6500000
+3.0,3.0,1450.0,chattogram,Bayazid,6400000
+3.0,3.0,1450.0,chattogram,Bayazid,6600000
+3.0,3.0,1630.0,chattogram,Muradpur,8150000
+4.0,4.0,2500.0,chattogram,Chawk Bazaar Ward,17500000
+3.0,4.0,1575.0,chattogram,Lal Khan Bazaar,8000000
+3.0,3.0,1100.0,chattogram,Lal Khan Bazaar,7000000
+3.0,3.0,1100.0,chattogram,Lal Khan Bazaar,6500000
+3.0,3.0,1590.0,chattogram,Jamal Khan,10000000
+3.0,4.0,1335.0,chattogram,Khulshi,8500000
+2.0,2.0,1000.0,chattogram,West Madarbari Ward,3200000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,7750000
+3.0,3.0,1300.0,chattogram,Double Mooring,6000000
+4.0,4.0,2061.0,chattogram,North Pahartali Ward,14500000
+2.0,2.0,800.0,chattogram,Firingee Bazaar Ward,4000000
+3.0,3.0,1520.0,chattogram,Chandgaon Ward,6000000
+3.0,3.0,1335.0,chattogram,Chandgaon Ward,4672500
+2.0,2.0,1090.0,chattogram,Chandgaon Ward,4500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,3.0,1462.0,chattogram,North Kattali Ward,9500000
+2.0,3.0,1110.0,chattogram,Chandgaon Ward,4995000
+2.0,3.0,1110.0,chattogram,Chandgaon Ward,4995000
+2.0,3.0,1110.0,chattogram,Chandgaon Ward,4995000
+3.0,3.0,1400.0,chattogram,Chattogram,7000000
+3.0,3.0,1400.0,chattogram,Chattogram,7000000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+3.0,3.0,1752.0,chattogram,Muradpur,13064000
+2.0,2.0,1500.0,chattogram,West Sholoshohor Ward,6750000
+3.0,3.0,1275.0,chattogram,Bakalia,5100000
+3.0,3.0,1435.0,chattogram,Bakalia,5740000
+3.0,3.0,1315.0,chattogram,Bakalia,5260000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,3.0,1470.0,chattogram,Bakalia,4410000
+3.0,3.0,1436.0,chattogram,Bagmoniram Ward,11500000
+3.0,4.0,1940.0,chattogram,Bagmoniram Ward,16132000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+3.0,3.0,1644.0,chattogram,Sholokbahar,9864000
+3.0,3.0,1739.0,chattogram,Khulshi,8695000
+3.0,3.0,1375.0,chattogram,Lal Khan Bazaar,8562500
+3.0,3.0,1148.0,chattogram,Bayazid,5592000
+4.0,3.0,1700.0,chattogram,Halishahar,12000000
+3.0,3.0,1517.0,chattogram,North Kattali Ward,8000000
+3.0,4.0,2280.0,chattogram,Bagmoniram Ward,22000000
+3.0,2.0,1200.0,chattogram,Double Mooring,6800000
+3.0,3.0,1500.0,chattogram,South Khulsi,11200000
+3.0,3.0,1500.0,chattogram,South Khulsi,11200000
+3.0,3.0,2000.0,chattogram,Khulshi,16000000
+3.0,5.0,2506.0,chattogram,Alkoron Ward,15000000
+3.0,2.0,750.0,chattogram,Chandgaon Ward,2500000
+3.0,3.0,1305.0,chattogram,Chandgaon Ward,6525000
+3.0,3.0,2400.0,chattogram,Chandgaon Ward,12000000
+3.0,3.0,1100.0,chattogram,Double Mooring,4500000
+2.0,2.0,1100.0,chattogram,West Sholoshohor Ward,6600000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+3.0,3.0,1150.0,chattogram,Bayazid,5800000
+3.0,3.0,1080.0,chattogram,Chandgaon Ward,5700000
+3.0,2.0,1075.0,chattogram,Alkoron Ward,5500000
+2.0,2.0,978.0,chattogram,North Kattali Ward,5000000
+3.0,3.0,1433.0,chattogram,Bayazid,7132000
+3.0,4.0,1350.0,chattogram,Bagmoniram Ward,8000000
+3.0,3.0,1665.0,chattogram,Sholokbahar,7000000
+3.0,3.0,1050.0,chattogram,Firingee Bazaar Ward,5250000
+2.0,2.0,900.0,chattogram,Firingee Bazaar Ward,4500000
+3.0,3.0,1466.0,chattogram,West Sholoshohor Ward,7000000
+3.0,3.0,1300.0,chattogram,Bayazid,7200000
+3.0,3.0,1500.0,chattogram,Double Mooring,8600000
+2.0,2.0,1015.0,chattogram,Double Mooring,5887000
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+2.0,2.0,800.0,chattogram,Firingee Bazaar Ward,4500000
+3.0,3.0,1672.0,chattogram,West Sholoshohor Ward,8000000
+3.0,4.0,1800.0,chattogram,Khulshi,8500000
+4.0,4.0,2500.0,chattogram,Chawk Bazaar Ward,17500000
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1275.0,chattogram,Lal Khan Bazaar,7393750
+3.0,3.0,1500.0,chattogram,North Kattali Ward,6500000
+3.0,3.0,6000.0,chattogram,Khulshi,95000000
+3.0,3.0,1200.0,chattogram,South Kattali Ward,4600000
+3.0,3.0,1250.0,chattogram,South Kattali Ward,3800000
+4.0,4.0,2500.0,chattogram,East Nasirabad,12000000
+3.0,3.0,1430.0,chattogram,Bakalia,7936000
+3.0,3.0,1430.0,chattogram,Bakalia,7936000
+3.0,3.0,1915.0,chattogram,Khulshi,11490000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1570.0,chattogram,Khulshi,11000000
+3.0,2.0,850.0,chattogram,Sholokbahar,4000000
+3.0,3.0,1500.0,chattogram,South Kattali Ward,9000000
+3.0,3.0,1423.0,chattogram,Double Mooring,7115000
+3.0,3.0,1835.0,chattogram,North Kattali Ward,13000000
+3.0,4.0,1350.0,chattogram,Chawk Bazaar Ward,7500000
+3.0,3.0,1615.0,chattogram,Jamal Khan,11500000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1580.0,chattogram,West Sholoshohor Ward,8000000
+3.0,3.0,1436.0,chattogram,Bagmoniram Ward,11500000
+3.0,4.0,1940.0,chattogram,Bagmoniram Ward,16132000
+3.0,3.0,2295.0,chattogram,Bagmoniram Ward,25000000
+3.0,3.0,1487.0,chattogram,Bakalia,9000000
+3.0,3.0,1440.0,chattogram,Bakalia,9936000
+3.0,3.0,1493.0,chattogram,Bakalia,9800000
+3.0,3.0,1493.0,chattogram,Bakalia,9800000
+3.0,3.0,1537.0,chattogram,Bagmoniram Ward,9000000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,1305.0,chattogram,Khulshi,11000000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+4.0,5.0,2540.0,chattogram,Bagmoniram Ward,29210000
+3.0,3.0,1700.0,chattogram,Bayazid,8384200
+3.0,4.0,1335.0,chattogram,Khulshi,8500000
+2.0,2.0,1000.0,chattogram,West Madarbari Ward,3200000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,7750000
+3.0,3.0,1300.0,chattogram,Double Mooring,6000000
+4.0,4.0,2061.0,chattogram,North Pahartali Ward,14500000
+2.0,2.0,800.0,chattogram,Firingee Bazaar Ward,4000000
+6.0,6.0,3800.0,chattogram,North Kattali Ward,24000000
+3.0,3.0,1520.0,chattogram,Chandgaon Ward,6000000
+3.0,3.0,1335.0,chattogram,Chandgaon Ward,4672500
+2.0,2.0,1090.0,chattogram,Chandgaon Ward,4500000
+3.0,3.0,1210.0,chattogram,Chandgaon Ward,7000000
+4.0,4.0,2200.0,chattogram,Chawk Bazaar Ward,15000000
+3.0,3.0,1621.0,chattogram,Muradpur,10500000
+3.0,3.0,1400.0,chattogram,Firingee Bazaar Ward,7500000
+2.0,2.0,600.0,chattogram,North Pahartali Ward,3000000
+4.0,4.0,2252.0,chattogram,Alkoron Ward,11260000
+3.0,3.0,1429.0,chattogram,Chattogram,8000000
+7.0,8.0,2800.0,chattogram,North Patenga Ward,30000000
+3.0,4.0,1800.0,chattogram,Bagmoniram Ward,16000000
+3.0,2.0,1075.0,chattogram,Alkoron Ward,5500000
+2.0,2.0,978.0,chattogram,North Kattali Ward,5000000
+3.0,3.0,1433.0,chattogram,Bayazid,7132000
+3.0,3.0,1150.0,chattogram,Bayazid,5800000
+2.0,2.0,900.0,chattogram,Firingee Bazaar Ward,4500000
+3.0,3.0,1080.0,chattogram,Chandgaon Ward,5700000
+3.0,3.0,1466.0,chattogram,West Sholoshohor Ward,7000000
+3.0,3.0,1300.0,chattogram,Bayazid,7200000
+3.0,3.0,1500.0,chattogram,Double Mooring,8600000
+2.0,2.0,1015.0,chattogram,Double Mooring,5887000
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+3.0,3.0,1459.0,chattogram,Double Mooring,8462200
+3.0,3.0,1337.0,chattogram,Double Mooring,7754600
+2.0,2.0,800.0,chattogram,Firingee Bazaar Ward,4500000
+3.0,3.0,1200.0,chattogram,South Kattali Ward,8000000
+3.0,3.0,1370.0,chattogram,Bayazid,6500000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,3.0,1435.0,chattogram,Bagmoniram Ward,7000000
+3.0,3.0,1500.0,chattogram,Double Mooring,8300000
+3.0,3.0,1485.0,chattogram,North Kattali Ward,8000000
+3.0,3.0,1350.0,chattogram,Jamal Khan,9450000
+3.0,3.0,1500.0,chattogram,Khulshi,6000000
+3.0,3.0,1254.0,chattogram,Khulshi,7000000
+5.0,5.0,2782.0,chattogram,Muradpur,21699600
+3.0,4.0,1780.0,chattogram,Khulshi,10500000
+3.0,3.0,1465.0,chattogram,Chawk Bazaar Ward,9962000
+3.0,3.0,1727.0,chattogram,Chawk Bazaar Ward,14500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+2.0,2.0,1500.0,chattogram,West Sholoshohor Ward,6750000
+3.0,3.0,1275.0,chattogram,Bakalia,5100000
+3.0,3.0,1435.0,chattogram,Bakalia,5740000
+3.0,3.0,1315.0,chattogram,Bakalia,5260000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1335.0,chattogram,Bakalia,5340000
+3.0,3.0,1325.0,chattogram,Bakalia,5300000
+3.0,3.0,1470.0,chattogram,Bakalia,4410000
+3.0,3.0,1316.0,chattogram,Khulshi,6200000
+3.0,3.0,1400.0,chattogram,North Kattali Ward,6500000
+3.0,3.0,1408.0,chattogram,Mohammadpur,5632000
+2.0,2.0,1000.0,chattogram,Bayazid,4000000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,7300000
+3.0,3.0,1244.0,chattogram,Halishahar,6500000
+3.0,3.0,1149.0,chattogram,Chandgaon Ward,7500000
+3.0,4.0,1429.0,chattogram,Chattogram,8500000
+2.0,2.0,969.0,chattogram,East Sholoshohor Ward,3600000
+3.0,3.0,1350.0,chattogram,West Sholoshohor Ward,6075000
+2.0,2.0,975.0,chattogram,West Sholoshohor Ward,3705000
+3.0,3.0,1165.0,chattogram,West Sholoshohor Ward,4427000
+3.0,3.0,1145.0,chattogram,East Sholoshohor Ward,5700000
+3.0,3.0,1145.0,chattogram,East Sholoshohor Ward,3400000
+3.0,3.0,1382.0,chattogram,West Sholoshohor Ward,6800000
+3.0,2.0,1180.0,chattogram,West Sholoshohor Ward,6200000
+3.0,3.0,1130.0,chattogram,Bakalia,5300000
+3.0,3.0,1500.0,chattogram,Double Mooring,8700000
+3.0,3.0,1545.0,chattogram,Khulshi,7500000
+3.0,3.0,1550.0,chattogram,Double Mooring,7750000
+3.0,3.0,1500.0,chattogram,Double Mooring,8700000
+2.0,2.0,969.0,chattogram,East Sholoshohor Ward,3600000
+3.0,3.0,1350.0,chattogram,West Sholoshohor Ward,6075000
+2.0,2.0,975.0,chattogram,West Sholoshohor Ward,3705000
+3.0,3.0,1165.0,chattogram,West Sholoshohor Ward,4427000
+3.0,3.0,1145.0,chattogram,East Sholoshohor Ward,5700000
+3.0,3.0,1145.0,chattogram,East Sholoshohor Ward,3400000
+3.0,3.0,1382.0,chattogram,West Sholoshohor Ward,6800000
+3.0,2.0,1180.0,chattogram,West Sholoshohor Ward,6200000
+3.0,3.0,1130.0,chattogram,Bakalia,5300000
+3.0,3.0,1550.0,chattogram,Chandgaon Ward,7300000
+3.0,3.0,1244.0,chattogram,Halishahar,6500000
+3.0,3.0,1700.0,chattogram,Bayazid,8384200
+3.0,3.0,1400.0,chattogram,Bayazid,8000000
+3.0,3.0,1149.0,chattogram,Chandgaon Ward,7500000
+3.0,4.0,1429.0,chattogram,Chattogram,8500000
+3.0,3.0,1545.0,chattogram,Khulshi,7500000
+3.0,3.0,1210.0,chattogram,Chandgaon Ward,7000000
+4.0,4.0,2200.0,chattogram,Chawk Bazaar Ward,15000000
+3.0,3.0,1621.0,chattogram,Muradpur,10500000
+3.0,3.0,1200.0,chattogram,South Kattali Ward,4600000
+3.0,3.0,1250.0,chattogram,South Kattali Ward,3800000
+3.0,3.0,6000.0,chattogram,Khulshi,95000000
+3.0,4.0,1800.0,chattogram,Khulshi,8500000
+3.0,3.0,1250.0,chattogram,North Pahartali Ward,7000000
+3.0,3.0,1465.0,chattogram,Chawk Bazaar Ward,9962000
+3.0,3.0,1727.0,chattogram,Chawk Bazaar Ward,14500000
+3.0,3.0,2295.0,chattogram,Bagmoniram Ward,25000000
+3.0,3.0,1487.0,chattogram,Bakalia,9000000
+3.0,3.0,1440.0,chattogram,Bakalia,9936000
+3.0,3.0,1493.0,chattogram,Bakalia,9800000
+3.0,3.0,1493.0,chattogram,Bakalia,9800000
+3.0,3.0,1537.0,chattogram,Bagmoniram Ward,9000000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+2.0,2.0,1025.0,chattogram,Jalalabad Housing Society,4500000
+3.0,3.0,1415.0,chattogram,Double Mooring,6367000
+3.0,3.0,1563.0,chattogram,Khulshi,9200000
+4.0,4.0,1700.0,chattogram,West Sholoshohor Ward,9500000
+3.0,4.0,2150.0,chattogram,Khulshi,13000000
+4.0,4.0,1800.0,chattogram,Muradpur,14040000
+3.0,4.0,1350.0,chattogram,Chawk Bazaar Ward,7500000
+3.0,3.0,1615.0,chattogram,Jamal Khan,11500000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+4.0,4.0,2500.0,chattogram,East Nasirabad,12000000
+3.0,3.0,1415.0,chattogram,Double Mooring,6367000
+3.0,3.0,1563.0,chattogram,Khulshi,9200000
+4.0,4.0,1700.0,chattogram,West Sholoshohor Ward,9500000
+3.0,4.0,2150.0,chattogram,Khulshi,13000000
+4.0,4.0,1800.0,chattogram,Muradpur,14040000
+3.0,3.0,1500.0,chattogram,Khulshi,9000000
+3.0,4.0,1760.0,chattogram,Muradpur,13120000
+3.0,3.0,1520.0,chattogram,Khulshi,10000000
+3.0,3.0,1387.0,chattogram,Bayazid,8000000
+3.0,3.0,1400.0,chattogram,Firingee Bazaar Ward,7500000
+4.0,4.0,2252.0,chattogram,Alkoron Ward,11260000
+3.0,3.0,1429.0,chattogram,Chattogram,8000000
+7.0,8.0,2800.0,chattogram,North Patenga Ward,30000000
+3.0,4.0,1800.0,chattogram,Bagmoniram Ward,16000000
+4.0,3.0,1400.0,chattogram,36 Goshail Danga Ward,7000000
+3.0,4.0,1620.0,chattogram,Khulshi,10854000
+3.0,4.0,1646.0,chattogram,Khulshi,11028200
+3.0,4.0,1686.0,chattogram,Khulshi,11296200
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1699.0,chattogram,Khulshi,8495000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+4.0,4.0,1750.0,chattogram,Chandgaon Ward,9500000
+3.0,3.0,1110.0,chattogram,Double Mooring,4440000
+3.0,3.0,1545.0,chattogram,Khulshi,7725000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+4.0,4.0,1750.0,chattogram,Chandgaon Ward,9500000
+3.0,3.0,2120.0,chattogram,Khulshi,19000000
+3.0,3.0,1530.0,chattogram,Bagmoniram Ward,12000000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,4.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+4.0,3.0,1873.0,chattogram,Firingee Bazaar Ward,12738000
+4.0,4.0,1858.0,chattogram,Khulshi,16000000
+3.0,3.0,1500.0,chattogram,Panchlaish,11000000
+3.0,3.0,1186.0,chattogram,Bakalia,5337000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1226.0,chattogram,Lal Khan Bazaar,7000000
+2.0,2.0,1054.0,chattogram,Lal Khan Bazaar,6500000
+3.0,3.0,1415.0,chattogram,Double Mooring,5820000
+3.0,3.0,1304.0,chattogram,North Kattali Ward,5998400
+3.0,3.0,2100.0,chattogram,South Khulsi,16800000
+4.0,3.0,1800.0,chattogram,Bayazid,9000000
+3.0,3.0,1100.0,chattogram,Dewri,7500000
+3.0,3.0,1300.0,chattogram,Khulshi,9700000
+3.0,2.0,1162.0,chattogram,Bayazid,5000000
+3.0,3.0,1253.0,chattogram,Bakalia,5638500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1350.0,chattogram,Bakalia,8000000
+3.0,3.0,1740.0,chattogram,Khulshi,12500000
+4.0,3.0,1873.0,chattogram,Firingee Bazaar Ward,12738000
+3.0,3.0,1300.0,chattogram,Khulshi,9700000
+3.0,3.0,1370.0,chattogram,Muradpur,13200000
+4.0,5.0,2622.0,chattogram,Bagmoniram Ward,30153000
+4.0,5.0,2530.0,chattogram,Bagmoniram Ward,29095000
+3.0,3.0,1331.0,chattogram,North Pahartali Ward,6500000
+3.0,3.0,1331.0,chattogram,North Pahartali Ward,6500000
+3.0,3.0,1350.0,chattogram,West Sholoshohor Ward,7000000
+4.0,4.0,1587.0,chattogram,Bayazid,10000000
+3.0,3.0,1305.0,chattogram,Khulshi,11000000
+3.0,3.0,1530.0,chattogram,Bagmoniram Ward,12000000
+2.0,2.0,950.0,chattogram,Bayazid,4000000
+2.0,2.0,920.0,chattogram,Bakalia,5800000
+3.0,4.0,1994.0,chattogram,Panchlaish,15500000
+3.0,4.0,1860.0,chattogram,Chawk Bazaar Ward,17500000
+3.0,3.0,1320.0,chattogram,Jamal Khan,9500000
+3.0,4.0,1750.0,chattogram,East Nasirabad,12250000
+3.0,3.0,1565.0,chattogram,Sholokbahar,9000000
+2.0,2.0,1013.0,chattogram,Double Mooring,4200000
+3.0,3.0,1262.0,chattogram,Bakalia,5679000
+3.0,3.0,1600.0,chattogram,Khulshi,12000000
+4.0,3.0,1800.0,chattogram,Bayazid,9000000
+3.0,3.0,1162.0,chattogram,Khulshi,6972000
+3.0,4.0,1592.0,chattogram,Chawk Bazaar Ward,8560000
+3.0,3.0,1100.0,chattogram,Dewri,7500000
+3.0,3.0,1628.0,chattogram,Khulshi,13000000
+3.0,3.0,1600.0,chattogram,Khulshi,10000000
+2.0,2.0,900.0,chattogram,Bayazid,4800000
+3.0,3.0,1420.0,chattogram,Muradpur,7100000
+3.0,3.0,1632.0,chattogram,Firingee Bazaar Ward,9160000
+3.0,2.0,1162.0,chattogram,Bayazid,5000000
+3.0,3.0,1783.0,chattogram,Muradpur,11589500
+5.0,5.0,2622.0,chattogram,Bagmoniram Ward,30153000
+3.0,3.0,1620.0,chattogram,Bayazid,6800000
+2.0,2.0,950.0,chattogram,Bayazid,4700000
+3.0,2.0,1050.0,chattogram,Bayazid,4200000
+3.0,4.0,1550.0,chattogram,Chawk Bazaar Ward,12000000
+3.0,2.0,1075.0,chattogram,Alkoron Ward,6000000
+3.0,3.0,1100.0,chattogram,Lal Khan Bazaar,6500000
+3.0,3.0,1100.0,chattogram,Lal Khan Bazaar,7000000
+3.0,4.0,1800.0,chattogram,Bagmoniram Ward,12000000
+3.0,3.0,1630.0,chattogram,Muradpur,8150000
+3.0,3.0,1699.0,chattogram,Khulshi,8495000
+3.0,3.0,1336.0,chattogram,Khulshi,6680000
+3.0,4.0,1800.0,chattogram,Halishahar,13450000
+3.0,3.0,1540.0,chattogram,Khulshi,7392000
+3.0,4.0,2500.0,chattogram,Bagmoniram Ward,21550000
+3.0,2.0,1500.0,chattogram,Bakalia,9500000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+3.0,3.0,1644.0,chattogram,Sholokbahar,9864000
+3.0,3.0,2000.0,chattogram,West Sholoshohor Ward,8500000
+3.0,3.0,1200.0,chattogram,Bakalia,7700000
+3.0,3.0,1235.0,chattogram,East Sholoshohor Ward,4100000
+3.0,3.0,1252.0,chattogram,West Sholoshohor Ward,6520000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1300.0,chattogram,Chandgaon Ward,7800000
+3.0,3.0,1300.0,chattogram,Chandgaon Ward,7800000
+3.0,3.0,2289.0,chattogram,Bagmoniram Ward,26000000
+3.0,3.0,1350.0,chattogram,West Sholoshohor Ward,9300000
+3.0,3.0,1627.0,chattogram,Halishahar,10500000
+3.0,3.0,1490.0,chattogram,Halishahar,6705000
+3.0,4.0,1604.0,chattogram,Bagmoniram Ward,8822000
+3.0,4.0,1301.0,chattogram,Bagmoniram Ward,11000000
+3.0,3.0,1400.0,chattogram,Bakalia,7700000
+3.0,3.0,1685.0,chattogram,Bakalia,9267500
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1500.0,chattogram,Bakalia,8250000
+3.0,3.0,1250.0,chattogram,Double Mooring,5000000
+3.0,3.0,2420.0,chattogram,Firingee Bazaar Ward,13310000
+3.0,3.0,1250.0,chattogram,Firingee Bazaar Ward,6500000
+3.0,3.0,1400.0,chattogram,Jamal Khan,10000000
+3.0,3.0,1300.0,chattogram,Halishahar,5400000
+3.0,3.0,1300.0,chattogram,Lal Khan Bazaar,7500000
+3.0,3.0,1200.0,chattogram,Lal Khan Bazaar,6000000
+3.0,3.0,2000.0,chattogram,Halishahar,11000000
+3.0,3.0,2200.0,chattogram,Halishahar,12100000
+3.0,3.0,1500.0,chattogram,Chandgaon Ward,9000000
+4.0,4.0,1700.0,chattogram,West Sholoshohor Ward,9500000
+3.0,3.0,1157.0,chattogram,Halishahar,4049500
+3.0,3.0,1388.0,chattogram,Double Mooring,5552000
+3.0,3.0,1790.0,chattogram,Double Mooring,7518000
+4.0,4.0,1500.0,chattogram,Double Mooring,4950000
+3.0,3.0,1700.0,chattogram,Bayazid,7000000
+3.0,3.0,1700.0,chattogram,Bayazid,7000000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,1313.0,chattogram,Chandgaon Ward,7200000
+3.0,3.0,1235.0,chattogram,East Sholoshohor Ward,4100000
+3.0,3.0,1300.0,chattogram,Double Mooring,7150000
+3.0,3.0,2000.0,chattogram,North Pahartali Ward,10500000
+3.0,3.0,1410.0,chattogram,Khulshi,8800000
+4.0,5.0,2750.0,chattogram,Double Mooring,20000000
+3.0,3.0,1800.0,chattogram,Muradpur,9500000
+3.0,3.0,1338.0,chattogram,Khulshi,12000000
+3.0,3.0,1500.0,chattogram,Double Mooring,9500000
+3.0,3.0,1640.0,chattogram,Bayazid,11000000
+3.0,3.0,1950.0,chattogram,Khulshi,18000000
+3.0,3.0,1433.0,chattogram,Bakalia,9887700
+3.0,3.0,1150.0,chattogram,Bayazid,5500000
+2.0,2.0,850.0,chattogram,East Sholoshohor Ward,3200000
+3.0,3.0,1100.0,chattogram,Bakalia,5000000
+3.0,3.0,1505.0,chattogram,West Sholoshohor Ward,6500000
+3.0,3.0,1435.0,chattogram,Bakalia,5740000
+3.0,3.0,1570.0,chattogram,Bakalia,6280000
+3.0,3.0,1315.0,chattogram,Bakalia,5260000
+3.0,3.0,1580.0,chattogram,Muradpur,13500000
+3.0,4.0,1800.0,chattogram,Bayazid,12500000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,5.0,2000.0,chattogram,Bayazid,13000000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+3.0,3.0,1544.0,chattogram,Sholokbahar,9264000
+2.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1200.0,chattogram,Firingee Bazaar Ward,6000000
+3.0,3.0,1392.0,chattogram,North Kattali Ward,8500000
+3.0,3.0,1180.0,chattogram,Sholokbahar,7500000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,6000000
+3.0,3.0,1320.0,chattogram,Chandgaon Ward,5940000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+2.0,2.0,1150.0,chattogram,Double Mooring,4600000
+3.0,3.0,1650.0,chattogram,Double Mooring,6600000
+2.0,2.0,1050.0,chattogram,Double Mooring,4200000
+3.0,3.0,1035.0,chattogram,Double Mooring,4347000
+27.0,10.0,12000.0,chattogram,Khulshi,130000000
+3.0,3.0,1295.0,chattogram,Bayazid,6500000
+3.0,3.0,1057.0,cumilla,Kandirpar,5250000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5800000
+3.0,3.0,1445.0,cumilla,Chotora,5750000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5900000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5282000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5282000
+3.0,3.0,1445.0,cumilla,Chotora,5650000
+3.0,3.0,1380.0,cumilla,Bagichagaon,5520000
+3.0,3.0,1547.0,cumilla,Jhautola,5878600
+3.0,4.0,1265.0,cumilla,Jhautola,5692500
+3.0,3.0,1438.0,cumilla,Thakur Para,5033000
+3.0,3.0,1350.0,cumilla,Thakur Para,4725000
+2.0,2.0,1050.0,cumilla,Moghultoli,4410000
+3.0,3.0,1500.0,cumilla,Bagichagaon,5700000
+3.0,3.0,1250.0,cumilla,Ashoktala,4375000
+3.0,3.0,1500.0,cumilla,Jhautola,6010000
+2.0,2.0,1080.0,cumilla,Thakur Para,3780000
+3.0,3.0,1380.0,cumilla,Bagichagaon,5244000
+3.0,3.0,1547.0,cumilla,Jhautola,6190000
+3.0,2.0,1030.0,cumilla,Kandirpar,3914000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5510000
+3.0,3.0,1438.0,cumilla,Thakur Para,5033000
+3.0,2.0,1010.0,cumilla,Ashoktala,3535000
+3.0,3.0,1350.0,cumilla,Ashoktala,5805000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5510000
+3.0,3.0,1500.0,cumilla,Bagichagaon,5750000
+3.0,3.0,1013.0,cumilla,Kandirpar,5000000
+3.0,3.0,1013.0,cumilla,Kandirpar,5000000
+3.0,3.0,1200.0,cumilla,Kandirpar,5500000
+3.0,2.0,1100.0,cumilla,Thakur Para,6000000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5600000
+3.0,2.0,1080.0,cumilla,Thakur Para,4800000
+3.0,3.0,1183.0,cumilla,Kandirpar,5800000
+3.0,3.0,1375.0,cumilla,Bagichagaon,5500000
+3.0,3.0,1260.0,cumilla,Ashoktala,4536000
+3.0,3.0,1380.0,cumilla,Bagichagaon,5520000
+3.0,3.0,1445.0,cumilla,Chotora,5780000
+3.0,3.0,1445.0,cumilla,Chotora,5780000
+2.0,2.0,1020.0,cumilla,Race Course,3570000
+3.0,3.0,1190.0,cumilla,Bagichagaon,5260000
+3.0,3.0,1400.0,cumilla,Ashoktala,4900000
+3.0,3.0,1265.0,cumilla,Bagichagaon,5060000
+3.0,3.0,1500.0,cumilla,Bagichagaon,6000000
+3.0,3.0,1316.0,cumilla,Kandirpar,5658800
+3.0,3.0,1380.0,cumilla,Bagichagaon,5244000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5586000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5586000
+3.0,3.0,1265.0,cumilla,Bagichagaon,5186500
+2.0,2.0,1020.0,cumilla,Moghultoli,4080000
+3.0,2.0,1100.0,cumilla,Ashoktala,4400000
+3.0,3.0,1358.0,cumilla,Thakur Para,5160000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5590000
+3.0,3.0,1220.0,cumilla,Kandirpar,4636000
+3.0,3.0,1330.0,cumilla,Monohorpur,5320000
+2.0,2.0,1080.0,cumilla,Thakur Para,3800000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5510000
+3.0,3.0,1028.0,cumilla,Kandirpar,5100000
+2.0,2.0,915.0,cumilla,Kandirpar,4700000
+3.0,3.0,1239.0,cumilla,Kandirpar,6700000
+3.0,2.0,1260.0,cumilla,Thakur Para,6800000
+3.0,2.0,1050.0,cumilla,Thakur Para,5500000
+3.0,2.0,1100.0,cumilla,Thakur Para,6000000
+3.0,3.0,1500.0,cumilla,Bagichagaon,6000000
+3.0,3.0,1550.0,cumilla,Jhautola,6510000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1547.0,cumilla,Jhautola,6965000
+3.0,3.0,1415.0,cumilla,Chotora,5660000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5560000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5282000
+3.0,3.0,1415.0,cumilla,Chotora,5665000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5880000
+3.0,3.0,1350.0,cumilla,Thakur Para,7300000
+3.0,3.0,1327.0,cumilla,Thakur Para,6900000
+3.0,2.0,1151.0,cumilla,Thakur Para,6000000
+3.0,2.0,1180.0,cumilla,Thakur Para,6400000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5282000
+3.0,3.0,1400.0,cumilla,Ashoktala,4900000
+3.0,3.0,1233.0,cumilla,Kandirpar,5301900
+2.0,2.0,1050.0,cumilla,Jhautola,4200000
+3.0,3.0,1300.0,cumilla,Bagichagaon,5200000
+3.0,3.0,1300.0,cumilla,Bagichagaon,4940000
+3.0,3.0,1445.0,cumilla,Chotora,5780000
+3.0,3.0,1415.0,cumilla,Chotora,5650000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5880000
+2.0,2.0,985.0,cumilla,Bagichagaon,3940000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5510000
+3.0,3.0,1375.0,cumilla,Bagichagaon,5250000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5800000
+3.0,2.0,1080.0,cumilla,Thakur Para,4100000
+2.0,2.0,1000.0,cumilla,Bagichagaon,3800000
+2.0,2.0,897.0,cumilla,Thakur Para,3139500
+3.0,3.0,1358.0,cumilla,Thakur Para,4753000
+3.0,3.0,1375.0,cumilla,Bagichagaon,5225000
+3.0,3.0,1415.0,cumilla,Chotora,5660000
+3.0,3.0,1550.0,cumilla,Jhautola,6505000
+2.0,2.0,915.0,cumilla,Kandirpar,4700000
+3.0,3.0,1547.0,cumilla,Jhautola,6188000
+3.0,3.0,1445.0,cumilla,Chotora,5775000
+3.0,3.0,1175.0,cumilla,Kandirpar,5000000
+3.0,3.0,1239.0,cumilla,Kandirpar,6700000
+2.0,2.0,750.0,cumilla,Bagichagaon,3000000
+3.0,3.0,1547.0,cumilla,Jhautola,6961000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1550.0,cumilla,Jhautola,6500000
+3.0,3.0,1550.0,cumilla,Jhautola,6510000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1350.0,cumilla,Thakur Para,5130000
+3.0,3.0,1380.0,cumilla,Bagichagaon,5520000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5560000
+3.0,3.0,1200.0,cumilla,Jhautola,4750000
+3.0,3.0,1470.0,cumilla,Bagichagaon,5586000
+3.0,3.0,1400.0,cumilla,Race Course,5320000
+3.0,3.0,1350.0,cumilla,Thakur Para,4725000
+2.0,2.0,900.0,cumilla,Thakur Para,3150000
+3.0,3.0,1350.0,cumilla,Thakur Para,5130000
+3.0,3.0,1547.0,cumilla,Jhautola,5878000
+2.0,2.0,1080.0,cumilla,Thakur Para,3780000
+3.0,3.0,1550.0,cumilla,Jhautola,6500000
+3.0,3.0,1550.0,cumilla,Jhautola,6510000
+3.0,3.0,1500.0,cumilla,Jhautola,6000000
+3.0,3.0,1350.0,cumilla,Thakur Para,5130000
+3.0,2.0,1025.0,cumilla,Kandirpar,5500000
+3.0,3.0,1200.0,cumilla,Kandirpar,5500000
+3.0,3.0,1380.0,cumilla,Bagichagaon,5520000
+3.0,3.0,1390.0,cumilla,Bagichagaon,5560000
+3.0,3.0,1415.0,cumilla,Chotora,5660000
+3.0,3.0,1445.0,cumilla,Chotora,5785000
+3.0,3.0,1450.0,cumilla,Bagichagaon,5900000
+2.0,2.0,985.0,cumilla,Bagichagaon,3940000
+3.0,3.0,1013.0,cumilla,Kandirpar,5000000
+2.0,2.0,1050.0,cumilla,Moghultoli,4200000
+2.0,2.0,1020.0,cumilla,Moghultoli,4080000
+2.0,2.0,1050.0,cumilla,Moghultoli,4200000
+2.0,2.0,1050.0,cumilla,Moghultoli,4410000
+2.0,2.0,1020.0,cumilla,Moghultoli,4080000
+3.0,3.0,1525.0,narayanganj-city,Shiddhirganj,6800000
+3.0,2.0,1050.0,narayanganj-city,Demra,6000000
+3.0,2.0,1380.0,narayanganj-city,Demra,6500000
+2.0,2.0,981.0,narayanganj-city,Demra,5500000
+3.0,3.0,1050.0,narayanganj-city,Demra,8000000
+3.0,3.0,1050.0,gazipur,Gazipur,3990000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1174.0,gazipur,Gazipur,4696000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+3.0,3.0,1440.0,gazipur,Gazipur,5900000
+3.0,3.0,1380.0,gazipur,Gazipur,5000000
+3.0,3.0,1380.0,gazipur,Gazipur,5000000
+3.0,3.0,1185.0,gazipur,Gazipur,4740000
+2.0,1.0,800.0,gazipur,Gazipur,1760000
+2.0,1.0,800.0,gazipur,Gazipur,1760000
+3.0,3.0,1050.0,gazipur,Gazipur,3990000
+15.0,10.0,6300.0,gazipur,Gazipur,17500000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,2.0,1032.0,gazipur,Gazipur,3600000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+2.0,1.0,700.0,gazipur,Gazipur,2240000
+2.0,1.0,800.0,gazipur,Gazipur,2560000
+2.0,1.0,800.0,gazipur,Gazipur,2560000
+3.0,2.0,950.0,gazipur,Gazipur,2950000
+3.0,3.0,1000.0,gazipur,Gazipur,3800000
+3.0,3.0,1000.0,gazipur,Gazipur,3800000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,950.0,gazipur,Gazipur,3800000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+2.0,2.0,950.0,gazipur,Gazipur,3800000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,2.0,1150.0,gazipur,Gazipur,4500000
+2.0,1.0,700.0,gazipur,Gazipur,2240000
+2.0,1.0,800.0,gazipur,Gazipur,2560000
+2.0,1.0,800.0,gazipur,Gazipur,2560000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,2.0,1200.0,gazipur,Gazipur,3300000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,950.0,gazipur,Gazipur,3800000
+3.0,3.0,1185.0,gazipur,Gazipur,4740000
+3.0,3.0,1100.0,gazipur,Gazipur,4000000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+4.0,4.0,2000.0,gazipur,Gazipur,4400000
+2.0,1.0,700.0,gazipur,Gazipur,2240000
+3.0,3.0,1028.0,gazipur,Gazipur,3906400
+3.0,3.0,1200.0,gazipur,Gazipur,4900000
+2.0,2.0,773.0,gazipur,Gazipur,2800000
+3.0,3.0,1000.0,gazipur,Gazipur,3800000
+3.0,3.0,1004.0,gazipur,Gazipur,3815200
+2.0,2.0,710.0,gazipur,Gazipur,2000000
+3.0,3.0,1500.0,gazipur,Gazipur,6000000
+3.0,3.0,1174.0,gazipur,Gazipur,4696000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,3.0,1004.0,gazipur,Gazipur,3815200
+3.0,3.0,1028.0,gazipur,Gazipur,3906400
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,3.0,1259.0,gazipur,Gazipur,4900000
+3.0,2.0,1080.0,gazipur,Gazipur,4320000
+3.0,3.0,1285.0,gazipur,Chandra,4112000
+2.0,1.0,720.0,gazipur,Gazipur,2600000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+3.0,3.0,1000.0,gazipur,Gazipur,4000000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,2.0,920.0,gazipur,Gazipur,3220000
+3.0,3.0,1185.0,gazipur,Gazipur,4740000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
+2.0,2.0,1000.0,gazipur,Gazipur,4300000
+3.0,3.0,1240.0,gazipur,Gazipur,4960000
+3.0,3.0,1300.0,gazipur,Gazipur,5200000
+3.0,3.0,1350.0,gazipur,Gazipur,4500000
