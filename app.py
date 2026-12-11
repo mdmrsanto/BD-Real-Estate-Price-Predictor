@@ -243,6 +243,7 @@ try:
     df_monthly, df_proj, slides_data, raw_sample = load_inflation_and_slides()
 except Exception as e:
     st.error(f"Error loading system artifacts: {e}")
+    st.code(traceback.format_exc())
     st.stop()
 
 # Helper function to compute inflation-adjusted future price
