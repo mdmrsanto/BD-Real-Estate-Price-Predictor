@@ -60,12 +60,9 @@ import streamlit, sklearn, pandas, numpy, joblib, xgboost
 print('✔ All core ML packages (streamlit, scikit-learn, xgboost, pandas, numpy, joblib) imported successfully!')
 "
     python -c "
-import joblib, json, os
-base = '.'
-model = joblib.load(os.path.join(base, 'models', 'model.pkl'))
-city = joblib.load(os.path.join(base, 'models', 'label_encoder_city.pkl'))
-loc = joblib.load(os.path.join(base, 'models', 'label_encoder_location.pkl'))
-print('✔ Pre-trained model estimators and label encoders loaded successfully!')
+from model_loader import load_model_artifacts
+model, city, loc, source = load_model_artifacts('.')
+print(f'✔ Model estimators and label encoders ready (source: {source})!')
 "
     echo "========================================================"
     echo "🎉 Verification passed! Auto-install functions perfectly."

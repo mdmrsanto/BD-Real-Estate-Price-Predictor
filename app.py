@@ -4,11 +4,12 @@ Interactive Web Application powered by Streamlit & Scikit-Learn
 """
 import os
 import json
-import joblib
+import traceback
 import pandas as pd
 import numpy as np
 import streamlit as st
 import streamlit.components.v1 as components
+from model_loader import load_model_artifacts
 
 st.set_page_config(
     page_title="Bangladesh House Price Predictor",
@@ -203,14 +204,9 @@ def format_bdt(val):
 @st.cache_resource
 def load_artifacts():
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    model_path = os.path.join(base_dir, "models", "model.pkl")
-    city_enc_path = os.path.join(base_dir, "models", "label_encoder_city.pkl")
-    loc_enc_path = os.path.join(base_dir, "models", "label_encoder_location.pkl")
     map_path = os.path.join(base_dir, "data", "locations", "city_locations_map.json")
 
-    model = joblib.load(model_path)
-    city_encoder = joblib.load(city_enc_path)
-    loc_encoder = joblib.load(loc_enc_path)
+    model, city_encoder, loc_encoder, _source = load_model_artifacts(base_dir)
 
     with open(map_path, "r", encoding="utf-8") as f:
         city_locations = json.load(f)
@@ -713,7 +709,10 @@ with tab_about:
     </html>
     """
 
-    components.html(html_slide_player, height=540, scrolling=False)
+    if hasattr(st, "iframe"):
+        st.iframe(html_slide_player, height=540)
+    else:
+        components.html(html_slide_player, height=540, scrolling=False)
 
     st.divider()
 

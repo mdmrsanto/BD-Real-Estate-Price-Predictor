@@ -41,7 +41,7 @@ if "%1"=="--check" (
     echo --------------------------------------------------------
     echo [*] Running auto-install verification test...
     python -c "import streamlit, sklearn, pandas, numpy, joblib, xgboost; print('[OK] All ML packages imported successfully!')"
-    python -c "import joblib, os; model = joblib.load('models/model.pkl'); print('[OK] Pre-trained models loaded successfully!')"
+    python -c "from model_loader import load_model_artifacts; m, c, l, src = load_model_artifacts('.'); print(f'[OK] Model estimators and label encoders ready (source: {src})!')"
     echo ========================================================
     echo [OK] Verification passed! Auto-install functions perfectly.
     echo ========================================================
